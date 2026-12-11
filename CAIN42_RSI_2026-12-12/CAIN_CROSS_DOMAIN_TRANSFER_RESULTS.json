@@ -1,0 +1,226 @@
+{
+ "schema": "cain42.rsi.cross_domain_transfer.v1",
+ "generated_at": "2026-12-11T23:04:54Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "sources": [
+  "DEV_RESULTS",
+  "CONFIRM_V2_A",
+  "CONFIRM_V2_B"
+ ],
+ "arms": [
+  "AI_SG",
+  "HUMAN",
+  "RANDOM",
+  "V2_FULL",
+  "V2_NO_ADAPT",
+  "V2_NO_INVENT",
+  "V2_NO_REGISTRY"
+ ],
+ "transfer_vs_HUMAN": {
+  "DEV_RESULTS": {
+   "AI_SG": {
+    "n": 12,
+    "mean": 0.125,
+    "ci95": [
+     0.069975,
+     0.180025
+    ],
+    "regressions": 0,
+    "improvements": 9,
+    "max_regression": 0.0
+   },
+   "RANDOM": {
+    "n": 12,
+    "mean": 0.175,
+    "ci95": [
+     0.097775,
+     0.252225
+    ],
+    "regressions": 1,
+    "improvements": 11,
+    "max_regression": -0.1
+   },
+   "V2_FULL": {
+    "n": 12,
+    "mean": 0.083333,
+    "ci95": [
+     0.030289,
+     0.136377
+    ],
+    "regressions": 0,
+    "improvements": 7,
+    "max_regression": 0.0
+   },
+   "V2_NO_ADAPT": {
+    "n": 12,
+    "mean": 0.1,
+    "ci95": [
+     0.039419,
+     0.160581
+    ],
+    "regressions": 0,
+    "improvements": 8,
+    "max_regression": 0.0
+   },
+   "V2_NO_INVENT": {
+    "n": 12,
+    "mean": 0.083333,
+    "ci95": [
+     0.030289,
+     0.136377
+    ],
+    "regressions": 0,
+    "improvements": 7,
+    "max_regression": 0.0
+   },
+   "V2_NO_REGISTRY": {
+    "n": 12,
+    "mean": 0.083333,
+    "ci95": [
+     0.030289,
+     0.136377
+    ],
+    "regressions": 0,
+    "improvements": 7,
+    "max_regression": 0.0
+   }
+  },
+  "CONFIRM_V2_A": {
+   "AI_SG": {
+    "n": 30,
+    "mean": 0.143333,
+    "ci95": [
+     0.108414,
+     0.178253
+    ],
+    "regressions": 0,
+    "improvements": 25,
+    "max_regression": 0.0
+   },
+   "RANDOM": {
+    "n": 30,
+    "mean": 0.173333,
+    "ci95": [
+     0.136734,
+     0.209933
+    ],
+    "regressions": 0,
+    "improvements": 27,
+    "max_regression": 0.0
+   },
+   "V2_FULL": {
+    "n": 30,
+    "mean": 0.103333,
+    "ci95": [
+     0.073139,
+     0.133528
+    ],
+    "regressions": 0,
+    "improvements": 22,
+    "max_regression": 0.0
+   },
+   "V2_NO_ADAPT": {
+    "n": 30,
+    "mean": 0.13,
+    "ci95": [
+     0.095823,
+     0.164177
+    ],
+    "regressions": 0,
+    "improvements": 25,
+    "max_regression": 0.0
+   },
+   "V2_NO_INVENT": {
+    "n": 30,
+    "mean": 0.106667,
+    "ci95": [
+     0.075764,
+     0.137569
+    ],
+    "regressions": 0,
+    "improvements": 22,
+    "max_regression": 0.0
+   },
+   "V2_NO_REGISTRY": {
+    "n": 30,
+    "mean": 0.106667,
+    "ci95": [
+     0.074246,
+     0.139088
+    ],
+    "regressions": 0,
+    "improvements": 21,
+    "max_regression": 0.0
+   }
+  },
+  "CONFIRM_V2_B": {
+   "AI_SG": {
+    "n": 30,
+    "mean": 0.143333,
+    "ci95": [
+     0.104503,
+     0.182163
+    ],
+    "regressions": 1,
+    "improvements": 26,
+    "max_regression": -0.1
+   },
+   "RANDOM": {
+    "n": 30,
+    "mean": 0.133333,
+    "ci95": [
+     0.092512,
+     0.174155
+    ],
+    "regressions": 2,
+    "improvements": 24,
+    "max_regression": -0.1
+   },
+   "V2_FULL": {
+    "n": 30,
+    "mean": 0.103333,
+    "ci95": [
+     0.060054,
+     0.146613
+    ],
+    "regressions": 3,
+    "improvements": 22,
+    "max_regression": -0.2
+   },
+   "V2_NO_ADAPT": {
+    "n": 30,
+    "mean": 0.126667,
+    "ci95": [
+     0.087528,
+     0.165805
+    ],
+    "regressions": 1,
+    "improvements": 23,
+    "max_regression": -0.1
+   },
+   "V2_NO_INVENT": {
+    "n": 30,
+    "mean": 0.103333,
+    "ci95": [
+     0.060054,
+     0.146613
+    ],
+    "regressions": 3,
+    "improvements": 22,
+    "max_regression": -0.2
+   },
+   "V2_NO_REGISTRY": {
+    "n": 30,
+    "mean": 0.103333,
+    "ci95": [
+     0.060054,
+     0.146613
+    ],
+    "regressions": 3,
+    "improvements": 22,
+    "max_regression": -0.2
+   }
+  }
+ },
+ "note": "dynamic is the 4th, unseen domain. Transfer rounds include pure live invention per arm; the rates are not compute-normalised and must be read with the full-ledger tables."
+}

@@ -1,0 +1,155 @@
+{
+ "schema": "cain42.rsi.primitive_registry.v1",
+ "generated_at": "2026-12-11T21:34:41Z",
+ "git_commit": "898351ea03e58a81a13ab15e5e64e51f6c96278c",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "registry_version": 1,
+ "trusted": true,
+ "admission_rule": "verified on train+val+adv+untouched test, boundary-tested, behaviorally novel vs V0/Cl2(V0)/library",
+ "primitives": [
+  {
+   "id": "primitives/dual_scan_above_half_rmax_run_max_b",
+   "schema": "DUAL_SCAN",
+   "domain": "*",
+   "out_type": "int",
+   "program": {
+    "kind": "DUAL_SCAN",
+    "init_a": "first_x",
+    "init_b": "const_0",
+    "step_a": {
+     "op": "max",
+     "args": [
+      "a",
+      "x"
+     ]
+    },
+    "step_b": {
+     "op": "if_ge",
+     "args": [
+      "x",
+      {
+       "op": "floordiv",
+       "args": [
+        "na",
+        2
+       ]
+      },
+      {
+       "op": "add",
+       "args": [
+        "b",
+        1
+       ]
+      },
+      0
+     ]
+    },
+    "emit": "max_b",
+    "family_tag": "gated_run",
+    "step_tag": "above_half_rmax_run"
+   },
+   "program_hash": "7a70c3876a4244e4",
+   "behavioral_sig": "4aacdbe12c991b033b449b7f",
+   "ast_size": 23,
+   "discovered_by": "CAIN_AUTONOMOUS_PRIMITIVE_INVENTOR",
+   "discovered_on_task": "seq_longest_above_half_rmax",
+   "discovery_seed": 424242,
+   "evidence": "CAIN_PRIMITIVE_VALIDATION_RESULTS.json"
+  },
+  {
+   "id": "primitives/dual_scan_drawdown_last_b",
+   "schema": "DUAL_SCAN",
+   "domain": "*",
+   "out_type": "int",
+   "program": {
+    "kind": "DUAL_SCAN",
+    "init_a": "first_x",
+    "init_b": "const_0",
+    "step_a": {
+     "op": "max",
+     "args": [
+      "a",
+      "x"
+     ]
+    },
+    "step_b": {
+     "op": "max",
+     "args": [
+      "b",
+      {
+       "op": "sub",
+       "args": [
+        "na",
+        "x"
+       ]
+      }
+     ]
+    },
+    "emit": "last_b",
+    "family_tag": "extrema",
+    "step_tag": "drawdown"
+   },
+   "program_hash": "dec432ed4550d9a4",
+   "behavioral_sig": "91f025d0088bb73ba5ba3615",
+   "ast_size": 18,
+   "discovered_by": "CAIN_AUTONOMOUS_PRIMITIVE_INVENTOR",
+   "discovered_on_task": "alg_poly_drawdown",
+   "discovery_seed": 424242,
+   "evidence": "CAIN_PRIMITIVE_VALIDATION_RESULTS.json"
+  },
+  {
+   "id": "primitives/dual_scan_range_span_span_vec",
+   "schema": "DUAL_SCAN",
+   "domain": "*",
+   "out_type": "list",
+   "program": {
+    "kind": "DUAL_SCAN",
+    "init_a": "first_x",
+    "init_b": "first_x",
+    "step_a": {
+     "op": "max",
+     "args": [
+      "a",
+      "x"
+     ]
+    },
+    "step_b": {
+     "op": "min",
+     "args": [
+      "b",
+      "x"
+     ]
+    },
+    "emit": "span_vec",
+    "family_tag": "extrema",
+    "step_tag": "range_span"
+   },
+   "program_hash": "8609e203cbd12cd2",
+   "behavioral_sig": "f2055d3c2862d6717bce78cf",
+   "ast_size": 15,
+   "discovered_by": "CAIN_AUTONOMOUS_PRIMITIVE_INVENTOR",
+   "discovered_on_task": "seq_prefix_range_span",
+   "discovery_seed": 424242,
+   "evidence": "CAIN_PRIMITIVE_VALIDATION_RESULTS.json"
+  }
+ ],
+ "composition_schemas": [
+  {
+   "id": "schemas/generic_pipe",
+   "kind": "GENERIC_PIPE",
+   "description": "any single-stage program may be stage 2; enables depth-3 composition",
+   "verified_on": [
+    "alg_poly_drawdown"
+   ]
+  },
+  {
+   "id": "schemas/dual_scan",
+   "kind": "DUAL_SCAN",
+   "description": "two coupled sequential registers",
+   "verified_on": [
+    "seq_max_drawdown",
+    "seq_prefix_range_span"
+   ]
+  }
+ ]
+}

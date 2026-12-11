@@ -1,0 +1,4 @@
+{"schema":"cain42.hda1.deviations.v1",
+ "D1":{"what":"The preregistered rule gates the compute ratio on the full ledger, but the frozen confirm.py analyze() computes ops_ratio from the engine's eval_ops_total (which omits fresh-task and final-evaluation search).",
+       "found":"before the confirmatory results were read, after the freeze; confirm.py was not edited",
+       "handling":"verify_hda1_offline.py applies the rule as written (full ledger). Full-ledger ratio 1.878 (A) / 1.865 (B); eval_ops ratio 1.677 / 1.696. Both are under the 3.0 cap, so the decision is the same either way."}}

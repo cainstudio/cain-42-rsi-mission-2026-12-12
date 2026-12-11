@@ -1,0 +1,19 @@
+{
+ "schema": "cain42.rsi.publication_manifest.v1",
+ "published_at": "2026-12-11T23:09:40Z",
+ "base_commit": "2993e618f3e1acb09ab38313cc893e5ae04193f4",
+ "surfaces": [
+  {
+   "path": "CAIN42_PUBLIC_DISCLOSURE_2026-12-12",
+   "kind": "local public disclosure",
+   "files_sha256": "2d8f25a9417b49f51989ecef5fce8eb60bbbbd52b4aaba74e289ad3fad7c527c"
+  },
+  {
+   "path": "CAIN42_PUBLICATION_STATE.json",
+   "kind": "canonical state manifest",
+   "key": "latest_cain42_rsi_mission"
+  }
+ ],
+ "external_surfaces_modified": [],
+ "note": "No external website was modified by this run. The canonical local surface and state manifest were updated append-only."
+}

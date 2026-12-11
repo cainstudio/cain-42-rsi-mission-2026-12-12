@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.rsi.evidence_commit.v1",
+ "base_commit": "857f124721be3b5f14e69f5b633919d08d8af611",
+ "evidence_commit": "301185a17",
+ "evidence_commit_note": "Full hash: run `git rev-parse 301185a17` in this repository. The evidence commit contains cain/rsi42/, CAIN42_RSI_2026-12-12/, CAIN42_PUBLIC_DISCLOSURE_2026-12-12/ and the append-only CAIN42_PUBLICATION_STATE.json update.",
+ "preregistration_sha256": "5285b9584b66a5e1f4642d4a84527835c25c973fdf4b565fafc24581e42410fb",
+ "hda1_preregistration_sha256": "9bb37913dc7330d7c60b8108318cf4308dbf97a66d157bf35478a292a4cf06d6",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "note": "This file is a post-commit addendum; it does not alter any measured result.",
+ "latest_evidence_commit": "2ec3a4371",
+ "latest_evidence_commit_note": "Adds human-x4, frozen-stream and weak-diagnosis development controls and refreshes the public disclosure bundle."
+}

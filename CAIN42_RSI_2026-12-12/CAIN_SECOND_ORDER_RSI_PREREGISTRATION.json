@@ -1,0 +1,407 @@
+{
+ "schema": "cain42.rsi.preregistration.v2",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study": "CAIN-42 RSI mission: adaptive discovery stream V2, autonomous primitive invention, and second-order improvement",
+ "frozen_at": "2026-12-11T21:47:00Z",
+ "designer_disclosure": "All procedures and the two new program skeletons (DUAL_SCAN, GENERIC_PIPE) were designed by Claude, an AI model, from diagnostics on development seeds only (500000-590000 namespace). The confirmatory seeds below did not exist before this freeze. No CAIN component rewrote its own source code. Any 'second-order' claim is restricted to measured improvement of the discovery procedure across generations, not to self-modification.",
+ "development_disclosure": {
+  "dev_seeds_namespace": "cain42-rsi-dev (500000-590000)",
+  "v2_dev_n": 12,
+  "v2_dev_result": {
+   "HUMAN": 0.825,
+   "AI_SG": 0.8972,
+   "V2_FULL": 0.9639,
+   "V2_NO_INVENT": 0.8611,
+   "V2_NO_REGISTRY": 0.9306,
+   "V2_NO_ADAPT": 0.9667,
+   "RANDOM": 0.8889,
+   "V2_minus_AI_SG": 0.0667,
+   "V2_minus_HUMAN": 0.1389,
+   "V2_minus_NO_INVENT": 0.1028,
+   "V2_minus_NO_REGISTRY": 0.0333,
+   "false_positives": 0
+  },
+  "frontier_disclosure": "Exhaustive over the enumerated sub-grammar: 39/40 benchmark tasks are representable with an expanded two-stage space where stage 1 may be any single-stage program. Only alg_poly_drawdown lies outside; DUAL_SCAN + GENERIC_PIPE make it representable. This is a grammar-relative result.",
+  "inventor_disclosure": "The inventor enumerates within two new skeletons and a generic pipeline combinator; it is not an open-ended program synthesizer and does not read ground-truth task functions.",
+  "selection": "V2_FULL is the preregistered treatment; V2_NO_ADAPT and V2_NO_REGISTRY are ablations, not candidate winners."
+ },
+ "arms": {
+  "HUMAN": {
+   "proc": {
+    "screening_mode": "fail_fast_1ex",
+    "dedup_semantics": true,
+    "diag_prior_strength": 0.65,
+    "memory_boost": 0.25,
+    "use_lifted_schemas": false,
+    "compose_budget_frac": 0.35,
+    "adv_screen_first": true
+   },
+   "mult": 6,
+   "registry": false
+  },
+  "AI_SG": {
+   "proc": {
+    "screening_mode": "fail_fast_1ex",
+    "dedup_semantics": true,
+    "diag_prior_strength": 0.65,
+    "memory_boost": 0.25,
+    "use_lifted_schemas": false,
+    "compose_budget_frac": 0.35,
+    "adv_screen_first": true,
+    "stream_mode": "budget_filled",
+    "two_cap": 2000,
+    "virtual_stage1": true,
+    "virt_k": 8
+   },
+   "mult": 6,
+   "registry": false
+  },
+  "V2_FULL": {
+   "proc": {
+    "screening_mode": "fail_fast_1ex",
+    "dedup_semantics": true,
+    "diag_prior_strength": 0.65,
+    "memory_boost": 0.25,
+    "use_lifted_schemas": false,
+    "compose_budget_frac": 0.35,
+    "adv_screen_first": true,
+    "stream_mode": "budget_filled",
+    "two_cap": 2000,
+    "virtual_stage1": true,
+    "virt_k": 8,
+    "v2_mode": true,
+    "v2_phase_a": 0.55,
+    "v2_phase_b": 0.25,
+    "v2_phase_c": 0.2,
+    "v2_failure_guided": true,
+    "v2_invent": true
+   },
+   "mult": 6,
+   "registry": true
+  },
+  "V2_NO_INVENT": {
+   "proc": {
+    "screening_mode": "fail_fast_1ex",
+    "dedup_semantics": true,
+    "diag_prior_strength": 0.65,
+    "memory_boost": 0.25,
+    "use_lifted_schemas": false,
+    "compose_budget_frac": 0.35,
+    "adv_screen_first": true,
+    "stream_mode": "budget_filled",
+    "two_cap": 2000,
+    "virtual_stage1": true,
+    "virt_k": 8,
+    "v2_mode": true,
+    "v2_phase_a": 0.55,
+    "v2_phase_b": 0.25,
+    "v2_phase_c": 0.2,
+    "v2_failure_guided": true,
+    "v2_invent": false
+   },
+   "mult": 6,
+   "registry": false
+  },
+  "V2_NO_ADAPT": {
+   "proc": {
+    "screening_mode": "fail_fast_1ex",
+    "dedup_semantics": true,
+    "diag_prior_strength": 0.65,
+    "memory_boost": 0.25,
+    "use_lifted_schemas": false,
+    "compose_budget_frac": 0.35,
+    "adv_screen_first": true,
+    "stream_mode": "budget_filled",
+    "two_cap": 2000,
+    "virtual_stage1": true,
+    "virt_k": 8,
+    "v2_mode": true,
+    "v2_phase_a": 0.75,
+    "v2_phase_c": 0.25,
+    "v2_failure_guided": false,
+    "v2_invent": true
+   },
+   "mult": 6,
+   "registry": true
+  },
+  "V2_NO_REGISTRY": {
+   "proc": {
+    "screening_mode": "fail_fast_1ex",
+    "dedup_semantics": true,
+    "diag_prior_strength": 0.65,
+    "memory_boost": 0.25,
+    "use_lifted_schemas": false,
+    "compose_budget_frac": 0.35,
+    "adv_screen_first": true,
+    "stream_mode": "budget_filled",
+    "two_cap": 2000,
+    "virtual_stage1": true,
+    "virt_k": 8,
+    "v2_mode": true,
+    "v2_phase_a": 0.55,
+    "v2_phase_b": 0.25,
+    "v2_phase_c": 0.2,
+    "v2_failure_guided": true,
+    "v2_invent": true
+   },
+   "mult": 6,
+   "registry": false
+  },
+  "RANDOM": {
+   "proc": {
+    "screening_mode": "fail_fast_1ex",
+    "dedup_semantics": true,
+    "diag_prior_strength": 0.65,
+    "memory_boost": 0.25,
+    "use_lifted_schemas": false,
+    "compose_budget_frac": 0.35,
+    "adv_screen_first": true,
+    "stream_mode": "budget_filled",
+    "two_cap": 2000,
+    "virtual_stage1": true,
+    "virt_k": 8,
+    "v2_mode": true,
+    "v2_phase_a": 0.8,
+    "v2_phase_c": 0.2,
+    "v2_failure_guided": false,
+    "v2_invent": false,
+    "v2_random": true
+   },
+   "mult": 6,
+   "registry": false
+  }
+ },
+ "primary": {
+  "id": "P1",
+  "treatment": "V2_FULL",
+  "control": "AI_SG",
+  "metric": "final_all_solve_rate",
+  "sesoi": 0.03,
+  "hypothesis": "At equal nominal evaluation budget, V2 solves more held-out tasks than the HDA-1 AI_SG stream."
+ },
+ "secondary": [
+  {
+   "id": "P2",
+   "treatment": "V2_FULL",
+   "control": "HUMAN",
+   "metric": "final_all_solve_rate",
+   "sesoi": 0.05
+  },
+  {
+   "id": "S1",
+   "treatment": "V2_FULL",
+   "control": "V2_NO_INVENT",
+   "metric": "final_all_solve_rate",
+   "sesoi": 0.03
+  },
+  {
+   "id": "S2",
+   "treatment": "V2_FULL",
+   "control": "V2_NO_REGISTRY",
+   "metric": "final_all_solve_rate",
+   "sesoi": 0.02
+  },
+  {
+   "id": "S3",
+   "treatment": "V2_FULL",
+   "control": "V2_NO_ADAPT",
+   "metric": "final_all_solve_rate",
+   "sesoi": 0.0
+  },
+  {
+   "id": "S4",
+   "treatment": "V2_FULL",
+   "control": "HUMAN",
+   "metric": "transfer_dynamic_rate",
+   "sesoi": 0.05
+  },
+  {
+   "id": "S5",
+   "treatment": "AI_SG",
+   "control": "HUMAN",
+   "metric": "final_all_solve_rate",
+   "sesoi": 0.05
+  }
+ ],
+ "decision_rule": {
+  "rule": "P1 and P2 must each pass on BOTH independent seed sets: mean paired difference >= SESOI, two-sided 95% t interval lower bound > 0, full-ledger compute ratio V2_FULL/AI_SG <= 1.5 (V2_FULL/HUMAN <= 3.0), and zero V2_FULL false positives. Otherwise the honest verdict is FAIL.",
+  "pass_verdict": "V2_BEATS_AI_SG_AND_HUMAN_DESIGN",
+  "fail_verdict": "V2_DOES_NOT_BEAT_BASELINES",
+  "compute_note": "Equal nominal budget (BASE_EVAL_BUDGET*6 per attempt for every arm). Full ledger counts every evaluation, including fresh-task, final-evaluation and transfer search."
+ },
+ "rsi": {
+  "primary": {
+   "id": "R1",
+   "treatment": "RECURSIVE",
+   "control": "FROZEN",
+   "metric": "final_process_solve",
+   "sesoi": 0.05,
+   "hypothesis": "Recursive meta-improvement of the discovery profile produces a more capable primitive-discovery process on fresh tasks with an empty library."
+  },
+  "secondary": [
+   {
+    "id": "R2",
+    "treatment": "RECURSIVE",
+    "control": "SINGLE",
+    "metric": "final_process_solve",
+    "sesoi": 0.03
+   },
+   {
+    "id": "R3",
+    "treatment": "RECURSIVE",
+    "control": "RANDOM",
+    "metric": "final_process_solve",
+    "sesoi": 0.03
+   }
+  ],
+  "decision_rule": "R1 and R2 must pass on BOTH seed sets (mean paired difference >= SESOI, CI low > 0, zero false positives). If they do not, no second-order RSI claim is made, even if object-level performance improves.",
+  "gens": 8,
+  "meta_generations": [
+   2,
+   4,
+   6
+  ],
+  "pass_verdict": "SECOND_ORDER_RSI_SUPPORTED",
+  "fail_verdict": "SECOND_ORDER_RSI_NOT_SUPPORTED"
+ },
+ "salts": {
+  "A": {
+   "drand_round": 6719818,
+   "randomness": "bb0c236d970c02e268975126e87c1d4d718e9b364eb273cffaba0cdbd52f9396",
+   "v2_seeds": [
+    619790,
+    651329,
+    679691,
+    661198,
+    637213,
+    606523,
+    651837,
+    613667,
+    651610,
+    655489,
+    681275,
+    682262,
+    639196,
+    660006,
+    621696,
+    649278,
+    645450,
+    688772,
+    637345,
+    684775,
+    661515,
+    640102,
+    603482,
+    606228,
+    636779,
+    685238,
+    616992,
+    610742,
+    647105,
+    638166
+   ],
+   "rsi_seeds": [
+    664360,
+    657990,
+    714958,
+    663748,
+    676964,
+    662292,
+    712484,
+    738167,
+    664728,
+    704808,
+    657732,
+    693399,
+    661627,
+    735270,
+    727882,
+    731189,
+    705964,
+    717799,
+    682910,
+    679503
+   ]
+  },
+  "B": {
+   "drand_round": 6719819,
+   "randomness": "474e1798474bff8391559d424671998e6ac6f257fb77053f8bfb83e745bbc9d3",
+   "v2_seeds": [
+    760497,
+    780773,
+    760797,
+    735931,
+    785890,
+    754843,
+    734189,
+    751048,
+    789390,
+    771363,
+    717362,
+    742643,
+    722818,
+    714066,
+    721027,
+    709794,
+    720093,
+    787672,
+    763128,
+    760320,
+    788050,
+    744701,
+    788943,
+    752073,
+    754038,
+    727410,
+    745199,
+    710228,
+    716356,
+    702320
+   ],
+   "rsi_seeds": [
+    808620,
+    830834,
+    771749,
+    755417,
+    796498,
+    829312,
+    826934,
+    813749,
+    838630,
+    774651,
+    776666,
+    768265,
+    805687,
+    823279,
+    754043,
+    827416,
+    762704,
+    771997,
+    819040,
+    792201
+   ]
+  }
+ },
+ "seed_derivation": "SHA256(tag || drand_randomness || uint32_be(i))[:4] mod 90000 + offset (V2 A:600000 B:700000; RSI A:650000 B:750000)",
+ "stopping_rule": "every (arm, seed) runs exactly once; no optional stopping; no exclusions",
+ "exclusion_rule": "none",
+ "hashed_files": {
+  "cain/ksr81r/engine.py": "662e47251bbc8988cb04d7056ba22ec414633a2c00fac4874d532efd5a6c3113",
+  "cain/ksr81r/meta.py": "a4c2b4ef3b64c07977ed68863ad66526555f256a3c66c4839eeb5499af644522",
+  "cain/ksr81r/diagnosis.py": "5062323edd20850a1ce50f4162ac4b8e0a77da5d4416f6fc65ecbb8686477179",
+  "cain/ksr81r/micro_ir.py": "f370e65275bd5c8516fc0c433ef584a4ed846ed2954c132857c8fecdc2e3efa0",
+  "cain/ksr81r/domains.py": "043b0ac2ff78c022bb8c986414aa1d4ec28503b56e84a4f5d4cb88abe8f71d35",
+  "cain/hda/mechanisms.py": "a6b6ff4e07d0e0a14e5a5d22d433479e1983f331e654c7dc63c95674e672acac",
+  "cain/rsi42/__init__.py": "97bc7731a0e01dfc1731ec8379693735dd51c617133ba4c995d40ea80b7cff07",
+  "cain/rsi42/ext_ir.py": "cd7a05a833581b4ad756610396f8dc77d889e21fba716ed12f9d8ddb40863026",
+  "cain/rsi42/cache.py": "6cfa4f22d7ea64149dc2eebf163ab3eec4e70e011e0e5873b409c4171f3c6882",
+  "cain/rsi42/frontier.py": "dada06c91ca9784ea8241bcfbd676e7d6bc76b96805cb6d94656756c4d8d421d",
+  "cain/rsi42/inventor.py": "bac92864a8786ff4359eb41346887031b484871bceb5aa570feeabc9df30a1bc",
+  "cain/rsi42/stream_v2.py": "6793de3df611c09707f997f0f57a9bdf878c4686796d2b8c5ef04d571663ad53",
+  "cain/rsi42/experiment.py": "3b6ea78770969989ea96f30b318fb645c853919571db1c3b22f9601242c0c35d",
+  "cain/rsi42/run_experiment.py": "703c94cdf86f6eb9e98690a409a55151453632e8dc9cee3b8784d9552bb38c41",
+  "cain/rsi42/analyze_v2.py": "f80b80aa8980aa38156e9a3924026608ddf20ca2b4a36591856cad10cbe92773",
+  "cain/rsi42/rsi_loop.py": "eac8d82ea75df6b9cbab4ebb84bc29b2a1fcd42b77318960cd3ef31e750c571f",
+  "CAIN42_RSI_2026-12-12/CAIN_NEW_PRIMITIVE_REGISTRY.json": "311d946898ae3d2fcadb8e3de2320d659a322e928a0d6e0313914d5db0270fb1"
+ }
+}

@@ -1,0 +1,3257 @@
+{
+ "schema": "cain42.rsi.primitive_validation.v1",
+ "generated_at": "2026-12-11T21:34:41Z",
+ "git_commit": "898351ea03e58a81a13ab15e5e64e51f6c96278c",
+ "seed": 424242,
+ "targets": {
+  "alg_poly_drawdown": {
+   "task_id": "alg_poly_drawdown",
+   "domain": "algebraic",
+   "out_type": "int",
+   "features": {
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 4,
+    "out_is_list": false,
+    "non_neg": true,
+    "binary": false,
+    "has_sentinel": false,
+    "bounded_by_len": false,
+    "monotone_out": false
+   },
+   "hypothesis": {
+    "schema": "DUAL_SCAN",
+    "why": "non-negative scalar over a sequence suggests running-max-derived state",
+    "predicted": "dual-register scan"
+   },
+   "tested": 12678,
+   "wall_seconds": 0.97,
+   "verified": [
+    {
+     "schema": "GENERIC_PIPE",
+     "program": {
+      "kind": "GENERIC_PIPE",
+      "stage1": {
+       "kind": "SEQ_SCAN",
+       "init": "const_0",
+       "step_ast": {
+        "op": "mod",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           {
+            "op": "mul",
+            "args": [
+             "acc",
+             "p"
+            ]
+           },
+           "x"
+          ]
+         },
+         97
+        ]
+       },
+       "emit": "vec",
+       "family_tag": "poly",
+       "step_tag": "horner_97"
+      },
+      "stage2": {
+       "kind": "DUAL_SCAN",
+       "init_a": "first_x",
+       "init_b": "const_0",
+       "step_a": {
+        "op": "max",
+        "args": [
+         "a",
+         "x"
+        ]
+       },
+       "step_b": {
+        "op": "max",
+        "args": [
+         "b",
+         {
+          "op": "sub",
+          "args": [
+           "na",
+           "x"
+          ]
+         }
+        ]
+       },
+       "emit": "last_b",
+       "family_tag": "extrema",
+       "step_tag": "drawdown"
+      },
+      "pipe": "direct"
+     },
+     "sig": "715e10f4104c452a5674d7b0",
+     "ast_size": 37,
+     "train_ops": 24,
+     "behaviour": "verified on train+val+adv+untouched test"
+    },
+    {
+     "schema": "GENERIC_PIPE",
+     "program": {
+      "kind": "GENERIC_PIPE",
+      "stage1": {
+       "kind": "SEQ_SCAN",
+       "init": "const_0",
+       "step_ast": {
+        "op": "mod",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           {
+            "op": "mul",
+            "args": [
+             "acc",
+             "p"
+            ]
+           },
+           "x"
+          ]
+         },
+         97
+        ]
+       },
+       "emit": "vec",
+       "family_tag": "poly",
+       "step_tag": "horner_97"
+      },
+      "stage2": {
+       "kind": "DUAL_SCAN",
+       "init_a": "first_x",
+       "init_b": "const_0",
+       "step_a": {
+        "op": "max",
+        "args": [
+         "a",
+         "x"
+        ]
+       },
+       "step_b": {
+        "op": "max",
+        "args": [
+         "b",
+         {
+          "op": "sub",
+          "args": [
+           "na",
+           "x"
+          ]
+         }
+        ]
+       },
+       "emit": "max_b",
+       "family_tag": "extrema",
+       "step_tag": "drawdown"
+      },
+      "pipe": "direct"
+     },
+     "sig": "715e10f4104c452a5674d7b0",
+     "ast_size": 37,
+     "train_ops": 24,
+     "behaviour": "verified on train+val+adv+untouched test"
+    }
+   ],
+   "rejected_sample": [
+    {
+     "schema": "GENERIC_PIPE",
+     "program": {
+      "kind": "GENERIC_PIPE",
+      "stage1": {
+       "kind": "SEQ_SCAN",
+       "init": "const_0",
+       "step_ast": {
+        "op": "mod",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           {
+            "op": "mul",
+            "args": [
+             "acc",
+             "p"
+            ]
+           },
+           "x"
+          ]
+         },
+         97
+        ]
+       },
+       "emit": "vec",
+       "family_tag": "poly",
+       "step_tag": "horner_97"
+      },
+      "stage2": {
+       "kind": "DUAL_SCAN",
+       "init_a": "first_x",
+       "init_b": "const_1",
+       "step_a": {
+        "op": "max",
+        "args": [
+         "a",
+         "x"
+        ]
+       },
+       "step_b": {
+        "op": "max",
+        "args": [
+         "b",
+         {
+          "op": "sub",
+          "args": [
+           "na",
+           "x"
+          ]
+         }
+        ]
+       },
+       "emit": "last_b",
+       "family_tag": "extrema",
+       "step_tag": "drawdown"
+      },
+      "pipe": "direct"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "adv",
+      "input": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       3
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "GENERIC_PIPE",
+     "program": {
+      "kind": "GENERIC_PIPE",
+      "stage1": {
+       "kind": "SEQ_SCAN",
+       "init": "const_0",
+       "step_ast": {
+        "op": "mod",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           {
+            "op": "mul",
+            "args": [
+             "acc",
+             "p"
+            ]
+           },
+           "x"
+          ]
+         },
+         97
+        ]
+       },
+       "emit": "vec",
+       "family_tag": "poly",
+       "step_tag": "horner_97"
+      },
+      "stage2": {
+       "kind": "DUAL_SCAN",
+       "init_a": "first_x",
+       "init_b": "const_1",
+       "step_a": {
+        "op": "max",
+        "args": [
+         "a",
+         "x"
+        ]
+       },
+       "step_b": {
+        "op": "max",
+        "args": [
+         "b",
+         {
+          "op": "sub",
+          "args": [
+           "na",
+           "x"
+          ]
+         }
+        ]
+       },
+       "emit": "max_b",
+       "family_tag": "extrema",
+       "step_tag": "drawdown"
+      },
+      "pipe": "direct"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "adv",
+      "input": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       3
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    }
+   ],
+   "sha256_task_instance": "aa6276558e1393a76a22d0500e9a9d6ef530a57aef7af6c2211f05c6a5336c1a"
+  },
+  "seq_max_drawdown": {
+   "task_id": "seq_max_drawdown",
+   "domain": "sequential",
+   "out_type": "int",
+   "features": {
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 3,
+    "out_is_list": false,
+    "non_neg": true,
+    "binary": false,
+    "has_sentinel": false,
+    "bounded_by_len": false,
+    "monotone_out": false
+   },
+   "hypothesis": {
+    "schema": "DUAL_SCAN",
+    "why": "non-negative scalar over a sequence suggests running-max-derived state",
+    "predicted": "dual-register scan"
+   },
+   "tested": 1138,
+   "wall_seconds": 0.11,
+   "verified": [
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "max",
+       "args": [
+        "b",
+        {
+         "op": "sub",
+         "args": [
+          "na",
+          "x"
+         ]
+        }
+       ]
+      },
+      "emit": "last_b",
+      "family_tag": "extrema",
+      "step_tag": "drawdown"
+     },
+     "sig": "0ce25197abd8135a2576fe20",
+     "ast_size": 18,
+     "train_ops": 24,
+     "behaviour": "verified on train+val+adv+untouched test"
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "max",
+       "args": [
+        "b",
+        {
+         "op": "sub",
+         "args": [
+          "na",
+          "x"
+         ]
+        }
+       ]
+      },
+      "emit": "max_b",
+      "family_tag": "extrema",
+      "step_tag": "drawdown"
+     },
+     "sig": "0ce25197abd8135a2576fe20",
+     "ast_size": 18,
+     "train_ops": 24,
+     "behaviour": "verified on train+val+adv+untouched test"
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "neg_inf",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "max",
+       "args": [
+        "b",
+        {
+         "op": "sub",
+         "args": [
+          "na",
+          "x"
+         ]
+        }
+       ]
+      },
+      "emit": "last_b",
+      "family_tag": "extrema",
+      "step_tag": "drawdown"
+     },
+     "sig": "0ce25197abd8135a2576fe20",
+     "ast_size": 18,
+     "train_ops": 24,
+     "behaviour": "verified on train+val+adv+untouched test"
+    },
+    {
+     "schema": "GENERIC_PIPE",
+     "program": {
+      "kind": "GENERIC_PIPE",
+      "stage1": {
+       "kind": "SEQ_SCAN",
+       "init": "const_0",
+       "step_ast": {
+        "op": "max",
+        "args": [
+         "acc",
+         "x"
+        ]
+       },
+       "emit": "vec",
+       "family_tag": "accum",
+       "step_tag": "max"
+      },
+      "stage2": {
+       "kind": "DUAL_SCAN",
+       "init_a": "first_x",
+       "init_b": "const_0",
+       "step_a": {
+        "op": "max",
+        "args": [
+         "a",
+         "x"
+        ]
+       },
+       "step_b": {
+        "op": "max",
+        "args": [
+         "b",
+         {
+          "op": "sub",
+          "args": [
+           "na",
+           "x"
+          ]
+         }
+        ]
+       },
+       "emit": "last_b",
+       "family_tag": "extrema",
+       "step_tag": "drawdown"
+      },
+      "pipe": "x_minus_z"
+     },
+     "sig": "0ce25197abd8135a2576fe20",
+     "ast_size": 31,
+     "train_ops": 24,
+     "behaviour": "verified on train+val+adv+untouched test"
+    }
+   ],
+   "rejected_sample": [
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "first_x",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "max",
+       "args": [
+        "b",
+        {
+         "op": "sub",
+         "args": [
+          "na",
+          "x"
+         ]
+        }
+       ]
+      },
+      "emit": "last_b",
+      "family_tag": "extrema",
+      "step_tag": "drawdown"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "adv",
+      "input": [
+       [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+       ],
+       5
+      ],
+      "expected": 0,
+      "got": 5
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "first_x",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "max",
+       "args": [
+        "b",
+        {
+         "op": "sub",
+         "args": [
+          "na",
+          "x"
+         ]
+        }
+       ]
+      },
+      "emit": "max_b",
+      "family_tag": "extrema",
+      "step_tag": "drawdown"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "adv",
+      "input": [
+       [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+       ],
+       5
+      ],
+      "expected": 0,
+      "got": 5
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "const_1",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "max",
+       "args": [
+        "b",
+        {
+         "op": "sub",
+         "args": [
+          "na",
+          "x"
+         ]
+        }
+       ]
+      },
+      "emit": "last_b",
+      "family_tag": "extrema",
+      "step_tag": "drawdown"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "adv",
+      "input": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       3
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "const_1",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "max",
+       "args": [
+        "b",
+        {
+         "op": "sub",
+         "args": [
+          "na",
+          "x"
+         ]
+        }
+       ]
+      },
+      "emit": "max_b",
+      "family_tag": "extrema",
+      "step_tag": "drawdown"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "adv",
+      "input": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       3
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    }
+   ],
+   "sha256_task_instance": "b0a17e92f9e06d132165aa33f6fee2dfda0a7f5bdec59b466b64b927f278013d"
+  },
+  "seq_prefix_range_span": {
+   "task_id": "seq_prefix_range_span",
+   "domain": "sequential",
+   "out_type": "list",
+   "features": {
+    "domain": "sequential",
+    "out_type": "list",
+    "tier": 4,
+    "out_is_list": true,
+    "non_neg": true,
+    "binary": false,
+    "has_sentinel": false,
+    "bounded_by_len": false,
+    "monotone_out": true
+   },
+   "hypothesis": {
+    "schema": "DUAL_SCAN",
+    "why": "monotone list output consistent with a coupled running extremum",
+    "predicted": "dual-register scan"
+   },
+   "tested": 11572,
+   "wall_seconds": 0.77,
+   "verified": [
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "first_x",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "min",
+       "args": [
+        "b",
+        "x"
+       ]
+      },
+      "emit": "span_vec",
+      "family_tag": "extrema",
+      "step_tag": "range_span"
+     },
+     "sig": "08f018b269440cdc487c5336",
+     "ast_size": 15,
+     "train_ops": 24,
+     "behaviour": "verified on train+val+adv+untouched test"
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "neg_inf",
+      "init_b": "first_x",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "min",
+       "args": [
+        "b",
+        "x"
+       ]
+      },
+      "emit": "span_vec",
+      "family_tag": "extrema",
+      "step_tag": "range_span"
+     },
+     "sig": "08f018b269440cdc487c5336",
+     "ast_size": 15,
+     "train_ops": 24,
+     "behaviour": "verified on train+val+adv+untouched test"
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "first_x",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "min",
+       "args": [
+        "b",
+        "x"
+       ]
+      },
+      "emit": "span_vec",
+      "family_tag": "extrema",
+      "step_tag": "range_span_last"
+     },
+     "sig": "08f018b269440cdc487c5336",
+     "ast_size": 15,
+     "train_ops": 24,
+     "behaviour": "verified on train+val+adv+untouched test"
+    }
+   ],
+   "rejected_sample": [],
+   "sha256_task_instance": "06285fdce2e3b98cb5f057edae4331b2f13d7d3a92ce759951ce6e8b3e96e218"
+  },
+  "seq_longest_above_half_rmax": {
+   "task_id": "seq_longest_above_half_rmax",
+   "domain": "sequential",
+   "out_type": "int",
+   "features": {
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 4,
+    "out_is_list": false,
+    "non_neg": true,
+    "binary": false,
+    "has_sentinel": false,
+    "bounded_by_len": false,
+    "monotone_out": false
+   },
+   "hypothesis": {
+    "schema": "DUAL_SCAN",
+    "why": "non-negative scalar over a sequence suggests running-max-derived state",
+    "predicted": "dual-register scan"
+   },
+   "tested": 12227,
+   "wall_seconds": 1.06,
+   "verified": [
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        {
+         "op": "floordiv",
+         "args": [
+          "na",
+          2
+         ]
+        },
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        0
+       ]
+      },
+      "emit": "max_b",
+      "family_tag": "gated_run",
+      "step_tag": "above_half_rmax_run"
+     },
+     "sig": "c505521319074563499d78f7",
+     "ast_size": 23,
+     "train_ops": 24,
+     "behaviour": "verified on train+val+adv+untouched test"
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "neg_inf",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        {
+         "op": "floordiv",
+         "args": [
+          "na",
+          2
+         ]
+        },
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        0
+       ]
+      },
+      "emit": "max_b",
+      "family_tag": "gated_run",
+      "step_tag": "above_half_rmax_run"
+     },
+     "sig": "c505521319074563499d78f7",
+     "ast_size": 23,
+     "train_ops": 24,
+     "behaviour": "verified on train+val+adv+untouched test"
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        {
+         "op": "floordiv",
+         "args": [
+          "na",
+          2
+         ]
+        },
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        0
+       ]
+      },
+      "emit": "max_b",
+      "family_tag": "gated_run",
+      "step_tag": "above_half_rmax_run_const"
+     },
+     "sig": "c505521319074563499d78f7",
+     "ast_size": 23,
+     "train_ops": 24,
+     "behaviour": "verified on train+val+adv+untouched test"
+    }
+   ],
+   "rejected_sample": [
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_0",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        {
+         "op": "floordiv",
+         "args": [
+          "na",
+          2
+         ]
+        },
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        0
+       ]
+      },
+      "emit": "max_b",
+      "family_tag": "gated_run",
+      "step_tag": "above_half_rmax_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "adv",
+      "input": [
+       [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       2
+      ],
+      "expected": 7,
+      "got": 6
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_1",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        {
+         "op": "floordiv",
+         "args": [
+          "na",
+          2
+         ]
+        },
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        0
+       ]
+      },
+      "emit": "max_b",
+      "family_tag": "gated_run",
+      "step_tag": "above_half_rmax_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "adv",
+      "input": [
+       [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       2
+      ],
+      "expected": 7,
+      "got": 6
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_0",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        {
+         "op": "floordiv",
+         "args": [
+          "na",
+          2
+         ]
+        },
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        0
+       ]
+      },
+      "emit": "max_b",
+      "family_tag": "gated_run",
+      "step_tag": "above_half_rmax_run_const"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "adv",
+      "input": [
+       [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       2
+      ],
+      "expected": 7,
+      "got": 6
+     }
+    }
+   ],
+   "sha256_task_instance": "1807e1989f69914b045efa5ace2f73898f06b307b22fa7606e2b155cc061234a"
+  },
+  "grp_bfs_dist": {
+   "task_id": "grp_bfs_dist",
+   "domain": "graph",
+   "out_type": "list",
+   "features": {
+    "domain": "graph",
+    "out_type": "list",
+    "tier": 1,
+    "out_is_list": true,
+    "non_neg": true,
+    "binary": false,
+    "has_sentinel": true,
+    "bounded_by_len": true,
+    "monotone_out": false
+   },
+   "hypothesis": {
+    "schema": "FIXPOINT_DIST",
+    "why": "graph task with sentinel/bounded outputs",
+    "predicted": "graph propagation skeleton"
+   },
+   "tested": 1,
+   "wall_seconds": 0.01,
+   "verified": [
+    {
+     "schema": "FIXPOINT_DIST",
+     "program": {
+      "kind": "FIXPOINT_DIST",
+      "emit": "vec",
+      "family_tag": "distance",
+      "step_tag": "bfs"
+     },
+     "sig": "b8791dba6cfa78bc5e1ae656",
+     "ast_size": 5,
+     "train_ops": 24,
+     "behaviour": "verified on train+val+adv+untouched test"
+    }
+   ],
+   "rejected_sample": [],
+   "sha256_task_instance": "59630f587d2d1e77f607749baa77a36d64737273e16fdded2f6e1874fba3ba5c"
+  },
+  "grp_cc_span": {
+   "task_id": "grp_cc_span",
+   "domain": "graph",
+   "out_type": "list",
+   "features": {
+    "domain": "graph",
+    "out_type": "list",
+    "tier": 4,
+    "out_is_list": true,
+    "non_neg": true,
+    "binary": false,
+    "has_sentinel": false,
+    "bounded_by_len": false,
+    "monotone_out": false
+   },
+   "hypothesis": {
+    "schema": "FIXPOINT_DIST",
+    "why": "graph task with sentinel/bounded outputs",
+    "predicted": "graph propagation skeleton"
+   },
+   "tested": 1,
+   "wall_seconds": 0.0,
+   "verified": [],
+   "rejected_sample": [],
+   "sha256_task_instance": "4806b7580744b1de1675f0d3d78b0b7c2d146564972e00bb7092412377a71393"
+  },
+  "dyn_adaptive_cusum": {
+   "task_id": "dyn_adaptive_cusum",
+   "domain": "dynamic",
+   "out_type": "list",
+   "features": {
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 3,
+    "out_is_list": true,
+    "non_neg": true,
+    "binary": false,
+    "has_sentinel": false,
+    "bounded_by_len": true,
+    "monotone_out": false
+   },
+   "hypothesis": {
+    "schema": "GENERIC_PIPE",
+    "why": "no single-stage skeleton matches; composition depth is the likely ceiling",
+    "predicted": "any-stage pipeline"
+   },
+   "tested": 11953,
+   "wall_seconds": 0.89,
+   "verified": [],
+   "rejected_sample": [],
+   "sha256_task_instance": "b4932dd3b5e3b9c2d8c4595f9df0d1885e94b7571f2c5b21b3c547f855210b9c"
+  },
+  "dyn_shock_persistence_max": {
+   "task_id": "dyn_shock_persistence_max",
+   "domain": "dynamic",
+   "out_type": "int",
+   "features": {
+    "domain": "dynamic",
+    "out_type": "int",
+    "tier": 4,
+    "out_is_list": false,
+    "non_neg": true,
+    "binary": true,
+    "has_sentinel": false,
+    "bounded_by_len": false,
+    "monotone_out": false
+   },
+   "hypothesis": {
+    "schema": "DUAL_SCAN",
+    "why": "non-negative scalar over a sequence suggests running-max-derived state",
+    "predicted": "dual-register scan"
+   },
+   "tested": 12678,
+   "wall_seconds": 1.39,
+   "verified": [],
+   "rejected_sample": [
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        {
+         "op": "sub",
+         "args": [
+          "na",
+          "p"
+         ]
+        },
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        0
+       ]
+      },
+      "emit": "min_b",
+      "family_tag": "gated_run",
+      "step_tag": "within_p_of_max_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "adv",
+      "input": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "neg_inf",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "max",
+       "args": [
+        "a",
+        "x"
+       ]
+      },
+      "step_b": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        {
+         "op": "sub",
+         "args": [
+          "na",
+          "p"
+         ]
+        },
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        0
+       ]
+      },
+      "emit": "min_b",
+      "family_tag": "gated_run",
+      "step_tag": "within_p_of_max_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "adv",
+      "input": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_0",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "b",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        "b"
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "hysteresis_transitions"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_0",
+      "init_b": "first_x",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "b",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        "b"
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "hysteresis_transitions"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_0",
+      "init_b": "const_1",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "b",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        "b"
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "hysteresis_transitions"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "b",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        "b"
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "hysteresis_transitions"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "first_x",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "b",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        "b"
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "hysteresis_transitions"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "const_1",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "b",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        "b"
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "hysteresis_transitions"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "neg_inf",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "b",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        "b"
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "hysteresis_transitions"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "neg_inf",
+      "init_b": "first_x",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "b",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        "b"
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "hysteresis_transitions"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "neg_inf",
+      "init_b": "const_1",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "b",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        "b"
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "hysteresis_transitions"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_1",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "b",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        "b"
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "hysteresis_transitions"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_1",
+      "init_b": "first_x",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "b",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        "b"
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "hysteresis_transitions"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_1",
+      "init_b": "const_1",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "b",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        "b"
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "hysteresis_transitions"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_0",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "prev_a",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        1
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "latch_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_0",
+      "init_b": "first_x",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "prev_a",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        1
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "latch_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_0",
+      "init_b": "const_1",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "prev_a",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        1
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "latch_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "prev_a",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        1
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "latch_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "first_x",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "prev_a",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        1
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "latch_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "first_x",
+      "init_b": "const_1",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "prev_a",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        1
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "latch_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "neg_inf",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "prev_a",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        1
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "latch_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "neg_inf",
+      "init_b": "first_x",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "prev_a",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        1
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "latch_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "neg_inf",
+      "init_b": "const_1",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "prev_a",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        1
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "latch_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_1",
+      "init_b": "const_0",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "prev_a",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        1
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "latch_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    },
+    {
+     "schema": "DUAL_SCAN",
+     "program": {
+      "kind": "DUAL_SCAN",
+      "init_a": "const_1",
+      "init_b": "first_x",
+      "step_a": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "a"
+         ]
+        }
+       ]
+      },
+      "step_b": {
+       "op": "if_neq",
+       "args": [
+        "na",
+        "prev_a",
+        {
+         "op": "add",
+         "args": [
+          "b",
+          1
+         ]
+        },
+        1
+       ]
+      },
+      "emit": "last_a",
+      "family_tag": "latch",
+      "step_tag": "latch_run"
+     },
+     "stage": "val_adv",
+     "counterexample": {
+      "split": "val",
+      "input": [
+       [
+        24,
+        19,
+        41,
+        19,
+        37,
+        39,
+        46,
+        34,
+        47,
+        20,
+        -23,
+        -2,
+        -3,
+        2,
+        0,
+        -24,
+        -1
+       ],
+       25
+      ],
+      "expected": 0,
+      "got": 1
+     }
+    }
+   ],
+   "sha256_task_instance": "2115bfa5c50c5c6739f31b1a6456f4c78b0508cd2c116436f75fd10e5614a75f"
+  },
+  "alg_sum_all": {
+   "task_id": "alg_sum_all",
+   "domain": "algebraic",
+   "out_type": "int",
+   "features": {
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 1,
+    "out_is_list": false,
+    "non_neg": false,
+    "binary": false,
+    "has_sentinel": false,
+    "bounded_by_len": false,
+    "monotone_out": false
+   },
+   "hypothesis": {
+    "schema": "GENERIC_PIPE",
+    "why": "no single-stage skeleton matches; composition depth is the likely ceiling",
+    "predicted": "any-stage pipeline"
+   },
+   "tested": 12678,
+   "wall_seconds": 0.92,
+   "verified": [],
+   "rejected_sample": [],
+   "sha256_task_instance": "75f44873652cd094f66467f5841e0b297a6813e81dff13c7ef545d9d12005a0a"
+  },
+  "dyn_ewma_track": {
+   "task_id": "dyn_ewma_track",
+   "domain": "dynamic",
+   "out_type": "list",
+   "features": {
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 1,
+    "out_is_list": true,
+    "non_neg": false,
+    "binary": false,
+    "has_sentinel": false,
+    "bounded_by_len": false,
+    "monotone_out": false
+   },
+   "hypothesis": {
+    "schema": "GENERIC_PIPE",
+    "why": "no single-stage skeleton matches; composition depth is the likely ceiling",
+    "predicted": "any-stage pipeline"
+   },
+   "tested": 11953,
+   "wall_seconds": 0.87,
+   "verified": [],
+   "rejected_sample": [],
+   "sha256_task_instance": "fc1dd6591819c585b8027f2c264eeb6c33e759ba81fac500591c5c709c28355f"
+  }
+ },
+ "redundancy": {
+  "case": "FIXPOINT_DIST vs FIXPOINT_ITER(min_self_agg_plus1)",
+  "behaviourally_equivalent": true,
+  "decision": "REJECTED_AS_REDUNDANT",
+  "note": "The frozen +1 relaxation already expresses BFS distance; adding a new kind would be unnecessary complexity."
+ },
+ "unlock": {
+  "alg_poly_drawdown": {
+   "unlocked_by": [
+    "primitives/dual_scan_drawdown_last_b",
+    "GENERIC_PIPE"
+   ],
+   "program_hash": "8ad57a759f4ce12a",
+   "verified": true
+  }
+ },
+ "counts": {
+  "targets_run": 10,
+  "verified_instances_found": 13,
+  "registry_size": 3,
+  "genuinely_new_useful_schemas": 2,
+  "redundant_schemas_rejected": 1
+ },
+ "wall_seconds": 7.0
+}

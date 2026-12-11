@@ -1,0 +1,5 @@
+HUMAN      solve=0.8125 ops=9078 tr=0.731 fp=0 dHUMAN=+0.0000
+HUMAN_M6   solve=0.8125 ops=9132 tr=0.731 fp=0 dHUMAN=+0.0000
+SG_K8_M4   solve=0.8708 ops=12831 tr=0.838 fp=0 dHUMAN=+0.0583
+SG_K8_M6   solve=0.8938 ops=15205 tr=0.869 fp=0 dHUMAN=+0.0812
+BF_M6      solve=0.8833 ops=11588 tr=0.881 fp=0 dHUMAN=+0.0708

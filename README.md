@@ -1,0 +1,96 @@
+# CAIN-42 — RSI Mission Evidence (2026-12-12)
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
+
+> ## HEADLINE
+> **CAIN-42 beats the human-designed mechanism at equal nominal budget on two independent fresh drand seed sets, with fewer operations than the previous AI stream and zero false positives.**
+>
+> - **V2 vs human**: **+0.1389** (set A), **+0.1478** (set B)
+> - **V2 vs HDA-1 AI stream**: **+0.0733 / +0.0733**, at **0.70×** the full-ledger compute
+> - **Frozen HDA-1 confirmation**: AI-designed **+0.0756 / +0.0589** over human (SESOI +0.05)
+> - **Invented mechanisms**: `DUAL_SCAN` (two-register scan) and `GENERIC_PIPE` (depth-3 composition); `FIXPOINT_DIST` rejected as redundant
+> - **Second-order RSI**: **NOT SUPPORTED** — preregistered SESOI missed; meta-search overfits small probes and did not rediscover the invention mechanism
+
+This repository is the complete, reproducible evidence bundle for the CAIN-42 RSI mission.
+It preserves every failure and null result. Do not quote a number without reading
+`CAIN_FAILURE_REGISTER.json` and `CAIN_FINAL_EVOLUTION_REPORT.md`.
+
+## Primary evidence
+
+| Document | What it contains |
+|---|---|
+| [`CAIN42_RSI_2026-12-12/CAIN_FINAL_EVOLUTION_REPORT.md`](CAIN42_RSI_2026-12-12/CAIN_FINAL_EVOLUTION_REPORT.md) | Full mission report and verdicts |
+| [`CAIN42_RSI_2026-12-12/HDA1_FINAL_CONFIRMATORY_REPORT.md`](CAIN42_RSI_2026-12-12/HDA1_FINAL_CONFIRMATORY_REPORT.md) | Frozen HDA-1 confirmation, contamination check, exact numbers |
+| [`CAIN42_RSI_2026-12-12/CAIN_SECOND_ORDER_RSI_PREREGISTRATION.md`](CAIN42_RSI_2026-12-12/CAIN_SECOND_ORDER_RSI_PREREGISTRATION.md) | RFC-3161 timestamped preregistration |
+| [`CAIN42_RSI_2026-12-12/CAIN_SECOND_ORDER_RSI_RESULTS.json`](CAIN42_RSI_2026-12-12/CAIN_SECOND_ORDER_RSI_RESULTS.json) | Machine-readable V2 + RSI verdicts |
+| [`CAIN42_RSI_2026-12-12/CAIN_CAPABILITY_FRONTIER.md`](CAIN42_RSI_2026-12-12/CAIN_CAPABILITY_FRONTIER.md) | Grammar-relative capability frontier |
+| [`CAIN42_RSI_2026-12-12/CAIN_NEW_PRIMITIVE_REGISTRY.json`](CAIN42_RSI_2026-12-12/CAIN_NEW_PRIMITIVE_REGISTRY.json) | Verified primitive registry with provenance |
+| [`CAIN42_RSI_2026-12-12/CAIN_FAILURE_REGISTER.json`](CAIN42_RSI_2026-12-12/CAIN_FAILURE_REGISTER.json) | Every preserved failure/deletion/null |
+| [`CAIN42_RSI_2026-12-12/CAIN_REPRODUCTION_PACKAGE/`](CAIN42_RSI_2026-12-12/CAIN_REPRODUCTION_PACKAGE/) | Environment, verifier, reproduction commands |
+
+## Confirmatory numbers
+
+30 fresh drand seeds per salt. Equal nominal budget (`BASE_EVAL_BUDGET × 6`).
+Full ledger charges every evaluation, including fresh-task, final-evaluation and
+transfer search.
+
+| Arm | Set A | Set B | Full ops (A) | Capability / 1k ops |
+|---|---:|---:|---:|---:|
+| Human-designed | 0.8256 | 0.8156 | 22,508 | 0.0367 |
+| HDA-1 AI stream (`AI_SG`) | 0.8911 | 0.8900 | 42,977 | 0.0207 |
+| **V2 (`V2_FULL`)** | **0.9644** | **0.9633** | **29,904** | **0.0323** |
+
+- **V2 − AI_SG**: +0.0733 (A), +0.0733 (B)
+- **V2 − HUMAN**: +0.1389 (A), +0.1478 (B)
+- Full-ledger **V2/AI_SG ratio**: 0.696 (A), 0.701 (B)
+- **False positives**: 0
+- **Verdict**: `V2_BEATS_AI_SG_AND_HUMAN_DESIGN`
+
+## Second-order RSI: the honest negative
+
+Preregistered SESOI: recursive meta-improvement must raise empty-library process
+capability by **+0.05** over frozen, and **+0.03** over single-shot.
+
+| Salt | RECURSIVE − FROZEN | RECURSIVE − SINGLE |
+|---|---:|---:|
+| A | +0.0175 (CI −0.003 to +0.038) | +0.010 |
+| B | +0.0200 (CI −0.003 to +0.043) | +0.020 |
+
+**Verdict: `SECOND_ORDER_RSI_NOT_SUPPORTED`.** 46/120 meta-adoptions; many were
+triggered by a one-task difference on a 6-task probe. The meta-search did not
+rediscover the AI's own invention mechanism. This is preserved as a failure, not
+hidden.
+
+## Integrity
+
+- HDA-1 frozen files are byte-identical; `artifacts_hda/` is the untouched frozen evidence.
+- RFC-3161 timestamp over the preregistration (Sectigo).
+- 38/38 HDA-1 offline checks pass.
+- All evidence files hashed in `CAIN42_RSI_2026-12-12/SHA256SUMS.txt`.
+- Preregistration SHA-256: `5285b9584b66a5e1f4642d4a84527835c25c973fdf4b565fafc24581e42410fb`
+- Evidence commit: `301185a174e3448a8663941c0943701a367917c8`
+- Controls/disclosures commit: `2ec3a4371fdd477ed251f5299d0fdb3aa5617ddd`
+
+## Reproduction
+
+```bash
+python3 -I code/hda/verify_hda1_offline.py artifacts_hda
+python3 -m cain.rsi42.verify_prereg        # from the main repository root
+python3 CAIN42_RSI_2026-12-12/CAIN_REPRODUCTION_PACKAGE/verify_all.py
+```
+
+## Scope and limits
+
+- Constructed micro-IR benchmark; the same team authored the engine, tasks and analysis.
+- No independent external replication.
+- The inventor is bounded by two designed skeletons; not open-ended synthesis.
+- `AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. LEVEL E: NOT ESTABLISHED.`
+
+## Links
+
+- Main repository: https://github.com/cainstudio/Cain-42
+- Public disclosure: [`CAIN42_PUBLIC_DISCLOSURE_2026-12-12/`](CAIN42_PUBLIC_DISCLOSURE_2026-12-12/)
+- Hugging Face dataset: https://huggingface.co/datasets/vicentenoriega/cain42-rsi-2026-12-12
+- Hugging Face Space: https://huggingface.co/spaces/vicentenoriega/cain42-rsi
+
+License: evidence and text CC BY 4.0; code Apache-2.0 unless otherwise noted.

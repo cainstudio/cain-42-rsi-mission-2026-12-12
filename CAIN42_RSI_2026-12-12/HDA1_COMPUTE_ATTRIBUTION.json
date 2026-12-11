@@ -1,0 +1,374 @@
+{
+ "schema": "cain42.hda1.compute_attribution.v1",
+ "generated_at": "2026-12-11T22:32:14Z",
+ "git_commit": "47ea0276ef8426555bdf29d5b53afa3f79bb1edd",
+ "source": "artifacts/hda/HDA1_RAW_RESULTS.json",
+ "prereg_sha256": "9bb37913dc7330d7c60b8108318cf4308dbf97a66d157bf35478a292a4cf06d6",
+ "by_salt": {
+  "A": {
+   "HUMAN": {
+    "solve": 0.821111,
+    "delta_solve": 0.0,
+    "full_ops": 21608.0,
+    "compute_ratio_vs_HUMAN": 1.0,
+    "capability_per_1k_full_ops": 0.038,
+    "transfer": 0.74,
+    "false_positives": 0
+   },
+   "AI_SG": {
+    "solve": 0.896667,
+    "delta_solve": 0.075556,
+    "full_ops": 40579.9,
+    "compute_ratio_vs_HUMAN": 1.878,
+    "capability_per_1k_full_ops": 0.0221,
+    "transfer": 0.87,
+    "false_positives": 0
+   },
+   "AI_BF": {
+    "solve": 0.884444,
+    "delta_solve": 0.063333,
+    "full_ops": 27881.9,
+    "compute_ratio_vs_HUMAN": 1.2904,
+    "capability_per_1k_full_ops": 0.03172,
+    "transfer": 0.883333,
+    "false_positives": 0
+   },
+   "DEFAULT": {
+    "solve": 0.78,
+    "delta_solve": -0.041111,
+    "full_ops": 95760.2,
+    "compute_ratio_vs_HUMAN": 4.4317,
+    "capability_per_1k_full_ops": 0.00815,
+    "transfer": 0.63,
+    "false_positives": 0
+   },
+   "HUMAN_minus_screening_mode": {
+    "solve": 0.794444,
+    "delta_solve": -0.026667,
+    "full_ops": 70337.7,
+    "compute_ratio_vs_HUMAN": 3.2552,
+    "capability_per_1k_full_ops": 0.01129,
+    "transfer": 0.7,
+    "false_positives": 0
+   },
+   "HUMAN_minus_dedup_semantics": {
+    "solve": 0.821111,
+    "delta_solve": 0.0,
+    "full_ops": 21608.0,
+    "compute_ratio_vs_HUMAN": 1.0,
+    "capability_per_1k_full_ops": 0.038,
+    "transfer": 0.74,
+    "false_positives": 0
+   },
+   "HUMAN_minus_diag_prior_strength": {
+    "solve": 0.816667,
+    "delta_solve": -0.004444,
+    "full_ops": 26674.7,
+    "compute_ratio_vs_HUMAN": 1.2345,
+    "capability_per_1k_full_ops": 0.03062,
+    "transfer": 0.72,
+    "false_positives": 0
+   },
+   "HUMAN_minus_memory_boost": {
+    "solve": 0.828889,
+    "delta_solve": 0.007778,
+    "full_ops": 21817.9,
+    "compute_ratio_vs_HUMAN": 1.0097,
+    "capability_per_1k_full_ops": 0.03799,
+    "transfer": 0.74,
+    "false_positives": 0
+   },
+   "HUMAN_minus_compose_budget_frac": {
+    "solve": 0.822222,
+    "delta_solve": 0.001111,
+    "full_ops": 21339.0,
+    "compute_ratio_vs_HUMAN": 0.9875,
+    "capability_per_1k_full_ops": 0.03853,
+    "transfer": 0.726667,
+    "false_positives": 0
+   },
+   "HUMAN_minus_adv_screen_first": {
+    "solve": 0.821111,
+    "delta_solve": 0.0,
+    "full_ops": 21601.2,
+    "compute_ratio_vs_HUMAN": 0.9997,
+    "capability_per_1k_full_ops": 0.03801,
+    "transfer": 0.74,
+    "false_positives": 0
+   }
+  },
+  "B": {
+   "HUMAN": {
+    "solve": 0.832222,
+    "delta_solve": 0.0,
+    "full_ops": 22104.8,
+    "compute_ratio_vs_HUMAN": 1.0,
+    "capability_per_1k_full_ops": 0.03765,
+    "transfer": 0.746667,
+    "false_positives": 0
+   },
+   "AI_SG": {
+    "solve": 0.891111,
+    "delta_solve": 0.058889,
+    "full_ops": 41219.5,
+    "compute_ratio_vs_HUMAN": 1.8647,
+    "capability_per_1k_full_ops": 0.02162,
+    "transfer": 0.893333,
+    "false_positives": 0
+   },
+   "AI_BF": {
+    "solve": 0.883333,
+    "delta_solve": 0.051111,
+    "full_ops": 29288.7,
+    "compute_ratio_vs_HUMAN": 1.325,
+    "capability_per_1k_full_ops": 0.03016,
+    "transfer": 0.883333,
+    "false_positives": 0
+   },
+   "DEFAULT": {
+    "solve": 0.785556,
+    "delta_solve": -0.046667,
+    "full_ops": 96334.1,
+    "compute_ratio_vs_HUMAN": 4.3581,
+    "capability_per_1k_full_ops": 0.00815,
+    "transfer": 0.63,
+    "false_positives": 0
+   },
+   "HUMAN_minus_screening_mode": {
+    "solve": 0.794444,
+    "delta_solve": -0.037778,
+    "full_ops": 72576.3,
+    "compute_ratio_vs_HUMAN": 3.2833,
+    "capability_per_1k_full_ops": 0.01095,
+    "transfer": 0.683333,
+    "false_positives": 0
+   },
+   "HUMAN_minus_dedup_semantics": {
+    "solve": 0.832222,
+    "delta_solve": 0.0,
+    "full_ops": 22104.8,
+    "compute_ratio_vs_HUMAN": 1.0,
+    "capability_per_1k_full_ops": 0.03765,
+    "transfer": 0.746667,
+    "false_positives": 0
+   },
+   "HUMAN_minus_diag_prior_strength": {
+    "solve": 0.826667,
+    "delta_solve": -0.005556,
+    "full_ops": 27010.3,
+    "compute_ratio_vs_HUMAN": 1.2219,
+    "capability_per_1k_full_ops": 0.03061,
+    "transfer": 0.733333,
+    "false_positives": 0
+   },
+   "HUMAN_minus_memory_boost": {
+    "solve": 0.837778,
+    "delta_solve": 0.005556,
+    "full_ops": 22091.6,
+    "compute_ratio_vs_HUMAN": 0.9994,
+    "capability_per_1k_full_ops": 0.03792,
+    "transfer": 0.753333,
+    "false_positives": 0
+   },
+   "HUMAN_minus_compose_budget_frac": {
+    "solve": 0.825556,
+    "delta_solve": -0.006667,
+    "full_ops": 21803.6,
+    "compute_ratio_vs_HUMAN": 0.9864,
+    "capability_per_1k_full_ops": 0.03786,
+    "transfer": 0.716667,
+    "false_positives": 0
+   },
+   "HUMAN_minus_adv_screen_first": {
+    "solve": 0.832222,
+    "delta_solve": 0.0,
+    "full_ops": 22099.4,
+    "compute_ratio_vs_HUMAN": 0.9998,
+    "capability_per_1k_full_ops": 0.03766,
+    "transfer": 0.746667,
+    "false_positives": 0
+   }
+  }
+ },
+ "interaction_ablation": {
+  "source": "CAIN42_RSI_2026-12-12/HDA1_COMPONENT_ABLATIONS.json",
+  "seed_namespace": "cain42-rsi-dev|ablate (500000+)",
+  "human_baseline": {
+   "solve": 0.820833,
+   "full_ops": 22569.6
+  },
+  "attribution": {
+   "HUMAN": {
+    "n": 16,
+    "solve": 0.820833,
+    "delta_solve_vs_HUMAN": 0.0,
+    "full_ops": 22569.6,
+    "delta_ops_pct": 0.0,
+    "transfer": 0.7625,
+    "tier34": 0.552083,
+    "false_positives": 0
+   },
+   "DEFAULT": {
+    "n": 16,
+    "solve": 0.785417,
+    "delta_solve_vs_HUMAN": -0.035417,
+    "full_ops": 99996.8,
+    "delta_ops_pct": 343.06,
+    "transfer": 0.64375,
+    "tier34": 0.526042,
+    "false_positives": 0
+   },
+   "minus_screening": {
+    "n": 16,
+    "solve": 0.797917,
+    "delta_solve_vs_HUMAN": -0.022917,
+    "full_ops": 73165.1,
+    "delta_ops_pct": 224.18,
+    "transfer": 0.7125,
+    "tier34": 0.494792,
+    "false_positives": 0
+   },
+   "minus_dedup": {
+    "n": 16,
+    "solve": 0.827083,
+    "delta_solve_vs_HUMAN": 0.00625,
+    "full_ops": 22427.6,
+    "delta_ops_pct": -0.63,
+    "transfer": 0.7625,
+    "tier34": 0.567708,
+    "false_positives": 0
+   },
+   "minus_adv": {
+    "n": 16,
+    "solve": 0.829167,
+    "delta_solve_vs_HUMAN": 0.008333,
+    "full_ops": 22357.6,
+    "delta_ops_pct": -0.94,
+    "transfer": 0.7625,
+    "tier34": 0.572917,
+    "false_positives": 0
+   },
+   "minus_diag": {
+    "n": 16,
+    "solve": 0.822917,
+    "delta_solve_vs_HUMAN": 0.002083,
+    "full_ops": 27713.4,
+    "delta_ops_pct": 22.79,
+    "transfer": 0.74375,
+    "tier34": 0.578125,
+    "false_positives": 0
+   },
+   "minus_screening_dedup": {
+    "n": 16,
+    "solve": 0.79375,
+    "delta_solve_vs_HUMAN": -0.027083,
+    "full_ops": 73460.6,
+    "delta_ops_pct": 225.49,
+    "transfer": 0.71875,
+    "tier34": 0.484375,
+    "false_positives": 0
+   },
+   "minus_screening_adv": {
+    "n": 16,
+    "solve": 0.79375,
+    "delta_solve_vs_HUMAN": -0.027083,
+    "full_ops": 73451.8,
+    "delta_ops_pct": 225.45,
+    "transfer": 0.71875,
+    "tier34": 0.484375,
+    "false_positives": 0
+   },
+   "minus_screening_diag": {
+    "n": 16,
+    "solve": 0.7625,
+    "delta_solve_vs_HUMAN": -0.058333,
+    "full_ops": 99835.5,
+    "delta_ops_pct": 342.35,
+    "transfer": 0.68125,
+    "tier34": 0.494792,
+    "false_positives": 0
+   },
+   "minus_dedup_adv": {
+    "n": 16,
+    "solve": 0.827083,
+    "delta_solve_vs_HUMAN": 0.00625,
+    "full_ops": 22441.6,
+    "delta_ops_pct": -0.57,
+    "transfer": 0.75625,
+    "tier34": 0.567708,
+    "false_positives": 0
+   },
+   "minus_dedup_diag": {
+    "n": 16,
+    "solve": 0.820833,
+    "delta_solve_vs_HUMAN": 0.0,
+    "full_ops": 27922.7,
+    "delta_ops_pct": 23.72,
+    "transfer": 0.74375,
+    "tier34": 0.572917,
+    "false_positives": 0
+   },
+   "minus_adv_diag": {
+    "n": 16,
+    "solve": 0.827083,
+    "delta_solve_vs_HUMAN": 0.00625,
+    "full_ops": 27764.2,
+    "delta_ops_pct": 23.02,
+    "transfer": 0.74375,
+    "tier34": 0.588542,
+    "false_positives": 0
+   },
+   "minus_screening_dedup_adv": {
+    "n": 16,
+    "solve": 0.79375,
+    "delta_solve_vs_HUMAN": -0.027083,
+    "full_ops": 73826.5,
+    "delta_ops_pct": 227.11,
+    "transfer": 0.7125,
+    "tier34": 0.484375,
+    "false_positives": 0
+   },
+   "minus_screening_dedup_diag": {
+    "n": 16,
+    "solve": 0.764583,
+    "delta_solve_vs_HUMAN": -0.05625,
+    "full_ops": 99891.3,
+    "delta_ops_pct": 342.59,
+    "transfer": 0.68125,
+    "tier34": 0.5,
+    "false_positives": 0
+   },
+   "minus_screening_adv_diag": {
+    "n": 16,
+    "solve": 0.76875,
+    "delta_solve_vs_HUMAN": -0.052083,
+    "full_ops": 99118.1,
+    "delta_ops_pct": 339.17,
+    "transfer": 0.68125,
+    "tier34": 0.510417,
+    "false_positives": 0
+   },
+   "minus_dedup_adv_diag": {
+    "n": 16,
+    "solve": 0.833333,
+    "delta_solve_vs_HUMAN": 0.0125,
+    "full_ops": 27644.1,
+    "delta_ops_pct": 22.48,
+    "transfer": 0.74375,
+    "tier34": 0.604167,
+    "false_positives": 0
+   },
+   "minus_screening_dedup_adv_diag": {
+    "n": 16,
+    "solve": 0.760417,
+    "delta_solve_vs_HUMAN": -0.060417,
+    "full_ops": 99991.2,
+    "delta_ops_pct": 343.04,
+    "transfer": 0.68125,
+    "tier34": 0.489583,
+    "false_positives": 0
+   }
+  },
+  "note": "Exploratory, fresh development seeds; not the frozen confirmatory sample."
+ }
+}

@@ -1,0 +1,489 @@
+{
+ "schema": "cain42.hda1.results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "prereg_sha256": "9bb37913dc7330d7c60b8108318cf4308dbf97a66d157bf35478a292a4cf06d6",
+ "salts": {
+  "A": {
+   "arms": {
+    "HUMAN": {
+     "solve": 0.821111,
+     "ops": 9086.8,
+     "transfer": 0.74,
+     "false_positives": 0
+    },
+    "AI_SG": {
+     "solve": 0.896667,
+     "ops": 15236.2,
+     "transfer": 0.87,
+     "false_positives": 0
+    },
+    "AI_BF": {
+     "solve": 0.884444,
+     "ops": 12714.7,
+     "transfer": 0.883333,
+     "false_positives": 0
+    },
+    "DEFAULT": {
+     "solve": 0.78,
+     "ops": 38283.1,
+     "transfer": 0.63,
+     "false_positives": 0
+    },
+    "HUMAN_minus_screening_mode": {
+     "solve": 0.794444,
+     "ops": 28281.9,
+     "transfer": 0.7,
+     "false_positives": 0
+    },
+    "HUMAN_minus_dedup_semantics": {
+     "solve": 0.821111,
+     "ops": 9086.8,
+     "transfer": 0.74,
+     "false_positives": 0
+    },
+    "HUMAN_minus_diag_prior_strength": {
+     "solve": 0.816667,
+     "ops": 11406.7,
+     "transfer": 0.72,
+     "false_positives": 0
+    },
+    "HUMAN_minus_memory_boost": {
+     "solve": 0.828889,
+     "ops": 9122.2,
+     "transfer": 0.74,
+     "false_positives": 0
+    },
+    "HUMAN_minus_compose_budget_frac": {
+     "solve": 0.822222,
+     "ops": 8962.6,
+     "transfer": 0.726667,
+     "false_positives": 0
+    },
+    "HUMAN_minus_adv_screen_first": {
+     "solve": 0.821111,
+     "ops": 9078.3,
+     "transfer": 0.74,
+     "false_positives": 0
+    }
+   },
+   "primary": {
+    "n": 30,
+    "mean": 0.075556,
+    "sd": 0.032676,
+    "se": 0.005966,
+    "t": 12.665,
+    "p_one_sided_normal_approx": 4.621741682856174e-37,
+    "ci95": [
+     0.063356,
+     0.087755
+    ],
+    "ops_ratio": 1.6767,
+    "pass": true
+   },
+   "secondary": [
+    {
+     "n": 30,
+     "mean": 0.063333,
+     "sd": 0.030763,
+     "se": 0.005617,
+     "t": 11.2763,
+     "p_one_sided_normal_approx": 8.595826218306095e-30,
+     "ci95": [
+      0.051848,
+      0.074819
+     ],
+     "id": "S1",
+     "treatment": "AI_BF",
+     "control": "HUMAN",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.012222,
+     "sd": 0.022289,
+     "se": 0.004069,
+     "t": 3.0034,
+     "p_one_sided_normal_approx": 0.0013347939053131056,
+     "ci95": [
+      0.0039,
+      0.020544
+     ],
+     "id": "S2",
+     "treatment": "AI_SG",
+     "control": "AI_BF",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.13,
+     "sd": 0.098786,
+     "se": 0.018036,
+     "t": 7.2079,
+     "p_one_sided_normal_approx": 2.840717636060185e-13,
+     "ci95": [
+      0.093117,
+      0.166883
+     ],
+     "id": "S3",
+     "treatment": "AI_SG",
+     "control": "HUMAN",
+     "metric": "transfer_dynamic_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.041111,
+     "sd": 0.034667,
+     "se": 0.006329,
+     "t": 6.4954,
+     "p_one_sided_normal_approx": 4.140649785157576e-11,
+     "ci95": [
+      0.028168,
+      0.054054
+     ],
+     "id": "S4",
+     "treatment": "HUMAN",
+     "control": "DEFAULT",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.026667,
+     "sd": 0.022145,
+     "se": 0.004043,
+     "t": 6.5955,
+     "p_one_sided_normal_approx": 2.1197969670116384e-11,
+     "ci95": [
+      0.018398,
+      0.034935
+     ],
+     "id": "A1",
+     "treatment": "HUMAN",
+     "control": "HUMAN_minus_screening_mode",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.0,
+     "sd": 0.0,
+     "se": 0.0,
+     "t": 0.0,
+     "p_one_sided_normal_approx": 1.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "id": "A2",
+     "treatment": "HUMAN",
+     "control": "HUMAN_minus_dedup_semantics",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.004444,
+     "sd": 0.022715,
+     "se": 0.004147,
+     "t": 1.0717,
+     "p_one_sided_normal_approx": 0.14193012955575218,
+     "ci95": [
+      -0.004036,
+      0.012925
+     ],
+     "id": "A3",
+     "treatment": "HUMAN",
+     "control": "HUMAN_minus_diag_prior_strength",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": -0.007778,
+     "sd": 0.014339,
+     "se": 0.002618,
+     "t": -2.9709,
+     "p_one_sided_normal_approx": 0.9985152277003579,
+     "ci95": [
+      -0.013132,
+      -0.002424
+     ],
+     "id": "A4",
+     "treatment": "HUMAN",
+     "control": "HUMAN_minus_memory_boost",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": -0.001111,
+     "sd": 0.025496,
+     "se": 0.004655,
+     "t": -0.2387,
+     "p_one_sided_normal_approx": 0.5943282680021903,
+     "ci95": [
+      -0.010631,
+      0.008408
+     ],
+     "id": "A5",
+     "treatment": "HUMAN",
+     "control": "HUMAN_minus_compose_budget_frac",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.0,
+     "sd": 0.0,
+     "se": 0.0,
+     "t": 0.0,
+     "p_one_sided_normal_approx": 1.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "id": "A6",
+     "treatment": "HUMAN",
+     "control": "HUMAN_minus_adv_screen_first",
+     "metric": "final_all_solve_rate"
+    }
+   ]
+  },
+  "B": {
+   "arms": {
+    "HUMAN": {
+     "solve": 0.832222,
+     "ops": 8891.4,
+     "transfer": 0.746667,
+     "false_positives": 0
+    },
+    "AI_SG": {
+     "solve": 0.891111,
+     "ops": 15083.8,
+     "transfer": 0.893333,
+     "false_positives": 0
+    },
+    "AI_BF": {
+     "solve": 0.883333,
+     "ops": 12365.1,
+     "transfer": 0.883333,
+     "false_positives": 0
+    },
+    "DEFAULT": {
+     "solve": 0.785556,
+     "ops": 37776.4,
+     "transfer": 0.63,
+     "false_positives": 0
+    },
+    "HUMAN_minus_screening_mode": {
+     "solve": 0.794444,
+     "ops": 28670.4,
+     "transfer": 0.683333,
+     "false_positives": 0
+    },
+    "HUMAN_minus_dedup_semantics": {
+     "solve": 0.832222,
+     "ops": 8891.4,
+     "transfer": 0.746667,
+     "false_positives": 0
+    },
+    "HUMAN_minus_diag_prior_strength": {
+     "solve": 0.826667,
+     "ops": 11072.4,
+     "transfer": 0.733333,
+     "false_positives": 0
+    },
+    "HUMAN_minus_memory_boost": {
+     "solve": 0.837778,
+     "ops": 8713.0,
+     "transfer": 0.753333,
+     "false_positives": 0
+    },
+    "HUMAN_minus_compose_budget_frac": {
+     "solve": 0.825556,
+     "ops": 8736.0,
+     "transfer": 0.716667,
+     "false_positives": 0
+    },
+    "HUMAN_minus_adv_screen_first": {
+     "solve": 0.832222,
+     "ops": 8885.6,
+     "transfer": 0.746667,
+     "false_positives": 0
+    }
+   },
+   "primary": {
+    "n": 30,
+    "mean": 0.058889,
+    "sd": 0.034667,
+    "se": 0.006329,
+    "t": 9.3042,
+    "p_one_sided_normal_approx": 6.748853082817072e-21,
+    "ci95": [
+     0.045946,
+     0.071832
+    ],
+    "ops_ratio": 1.6964,
+    "pass": true
+   },
+   "secondary": [
+    {
+     "n": 30,
+     "mean": 0.051111,
+     "sd": 0.028679,
+     "se": 0.005236,
+     "t": 9.7614,
+     "p_one_sided_normal_approx": 8.239905148860571e-23,
+     "ci95": [
+      0.040403,
+      0.061819
+     ],
+     "id": "S1",
+     "treatment": "AI_BF",
+     "control": "HUMAN",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.007778,
+     "sd": 0.024264,
+     "se": 0.00443,
+     "t": 1.7557,
+     "p_one_sided_normal_approx": 0.039571112461089096,
+     "ci95": [
+      -0.001282,
+      0.016837
+     ],
+     "id": "S2",
+     "treatment": "AI_SG",
+     "control": "AI_BF",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.146667,
+     "sd": 0.107425,
+     "se": 0.019613,
+     "t": 7.478,
+     "p_one_sided_normal_approx": 3.7734271018686204e-14,
+     "ci95": [
+      0.106558,
+      0.186775
+     ],
+     "id": "S3",
+     "treatment": "AI_SG",
+     "control": "HUMAN",
+     "metric": "transfer_dynamic_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.046667,
+     "sd": 0.044291,
+     "se": 0.008086,
+     "t": 5.771,
+     "p_one_sided_normal_approx": 3.939624338684431e-09,
+     "ci95": [
+      0.03013,
+      0.063203
+     ],
+     "id": "S4",
+     "treatment": "HUMAN",
+     "control": "DEFAULT",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.037778,
+     "sd": 0.025869,
+     "se": 0.004723,
+     "t": 7.9986,
+     "p_one_sided_normal_approx": 6.29369572485854e-16,
+     "ci95": [
+      0.028119,
+      0.047436
+     ],
+     "id": "A1",
+     "treatment": "HUMAN",
+     "control": "HUMAN_minus_screening_mode",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.0,
+     "sd": 0.0,
+     "se": 0.0,
+     "t": 0.0,
+     "p_one_sided_normal_approx": 1.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "id": "A2",
+     "treatment": "HUMAN",
+     "control": "HUMAN_minus_dedup_semantics",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.005556,
+     "sd": 0.023298,
+     "se": 0.004254,
+     "t": 1.3061,
+     "p_one_sided_normal_approx": 0.09576024344982714,
+     "ci95": [
+      -0.003143,
+      0.014254
+     ],
+     "id": "A3",
+     "treatment": "HUMAN",
+     "control": "HUMAN_minus_diag_prior_strength",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": -0.005556,
+     "sd": 0.015371,
+     "se": 0.002806,
+     "t": -1.9796,
+     "p_one_sided_normal_approx": 0.9761272128121572,
+     "ci95": [
+      -0.011295,
+      0.000183
+     ],
+     "id": "A4",
+     "treatment": "HUMAN",
+     "control": "HUMAN_minus_memory_boost",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.006667,
+     "sd": 0.022145,
+     "se": 0.004043,
+     "t": 1.6489,
+     "p_one_sided_normal_approx": 0.04958782728527536,
+     "ci95": [
+      -0.001602,
+      0.014935
+     ],
+     "id": "A5",
+     "treatment": "HUMAN",
+     "control": "HUMAN_minus_compose_budget_frac",
+     "metric": "final_all_solve_rate"
+    },
+    {
+     "n": 30,
+     "mean": 0.0,
+     "sd": 0.0,
+     "se": 0.0,
+     "t": 0.0,
+     "p_one_sided_normal_approx": 1.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "id": "A6",
+     "treatment": "HUMAN",
+     "control": "HUMAN_minus_adv_screen_first",
+     "metric": "final_all_solve_rate"
+    }
+   ]
+  }
+ },
+ "primary_pass_both_salts": true,
+ "verdict": "AI_DESIGN_BEATS_HUMAN_DESIGN"
+}

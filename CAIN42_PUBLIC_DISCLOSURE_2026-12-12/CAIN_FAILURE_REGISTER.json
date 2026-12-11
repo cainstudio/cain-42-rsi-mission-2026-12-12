@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.rsi.failure_register.v1",
+ "generated_at": "2026-12-11T23:04:46Z",
+ "failures": [
+  {
+   "id": "F-HDA-D1",
+   "severity": "documented_deviation",
+   "what": "Frozen confirm.py compute gate used eval_ops_total, omitting fresh/final search.",
+   "handling": "Offline verifier applied the rule as written with the full ledger; ratio 1.878/1.865, decision unchanged.",
+   "status": "resolved_by_documentation",
+   "evidence": "artifacts/hda/HDA1_DEVIATIONS.json"
+  },
+  {
+   "id": "F-ABORT-GRID",
+   "severity": "aborted_execution",
+   "what": "768-procedure lever grid stopped unfinished to free host CPU.",
+   "handling": "No grid result informed candidate selection; confirmatory run completed both salts.",
+   "status": "no_contamination",
+   "evidence": "artifacts/hda/HDA1_DESIGN.json"
+  },
+  {
+   "id": "F-DIST-REDUNDANT",
+   "severity": "rejected_invention",
+   "what": "FIXPOINT_DIST was behaviourally equivalent to frozen FIXPOINT_ITER(min_self_agg_plus1).",
+   "handling": "Rejected from the trusted registry as unnecessary complexity.",
+   "status": "rejected",
+   "evidence": "CAIN_PRIMITIVE_VALIDATION_RESULTS.json"
+  },
+  {
+   "id": "F-ONLINE-PIPE",
+   "severity": "search_failure",
+   "what": "V2 without inherited registry failed to synthesize alg_poly_drawdown online within the per-task budget.",
+   "handling": "Offline inventor verified DUAL_SCAN + GENERIC_PIPE; inherited registry unlocks it. Reported as narrow inheritance, not online autonomy.",
+   "status": "explained",
+   "evidence": "CAIN_PRIMITIVE_VALIDATION_RESULTS.json"
+  },
+  {
+   "id": "F-ADAPT-NULL",
+   "severity": "null_result",
+   "what": "Failure-guided phase reallocation (V2_NO_ADAPT ablation) did not improve final solve on development seeds.",
+   "handling": "Reported as null; not claimed as a mechanism.",
+   "status": "negative_result_preserved",
+   "evidence": "DEV_RESULTS.json"
+  },
+  {
+   "id": "F-NO-REPLICATION",
+   "severity": "external_validity",
+   "what": "No independent external replication of V2 or RSI results at report time.",
+   "handling": "Claims restricted to internal, reproducible evidence.",
+   "status": "open",
+   "evidence": "this report"
+  },
+  {
+   "id": "F-BENCH-CONSTRUCTED",
+   "severity": "external_validity",
+   "what": "All 40 tasks and the engine were authored by the same team.",
+   "handling": "Stated as a limit; no claim of general intelligence.",
+   "status": "open",
+   "evidence": "CAIN_CAPABILITY_FRONTIER.md"
+  }
+ ]
+}

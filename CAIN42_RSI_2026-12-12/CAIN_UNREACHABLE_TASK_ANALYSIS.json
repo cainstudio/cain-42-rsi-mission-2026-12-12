@@ -1,0 +1,3496 @@
+{
+ "schema": "cain42.rsi.frontier.v1",
+ "generated_at": "2026-12-11T21:28:13Z",
+ "wall_seconds": 21.9,
+ "seed": 424242,
+ "note": "Exhaustive over the enumerated finite sub-grammar only. D_OUTSIDE is relative to this grammar and never means mathematically unsolvable.",
+ "rows": [
+  {
+   "task_id": "alg_sum_all",
+   "frozen": {
+    "task_id": "alg_sum_all",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "add",
+      "args": [
+       "acc",
+       "x"
+      ]
+     },
+     "emit": "last",
+     "family_tag": "accum",
+     "step_tag": "add"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 24,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "alg_sum_all",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "add",
+      "args": [
+       "acc",
+       "x"
+      ]
+     },
+     "emit": "last",
+     "family_tag": "accum",
+     "step_tag": "add"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 24,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "alg_horner_poly",
+   "frozen": {
+    "task_id": "alg_horner_poly",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "mod",
+      "args": [
+       {
+        "op": "add",
+        "args": [
+         {
+          "op": "mul",
+          "args": [
+           "acc",
+           "p"
+          ]
+         },
+         "x"
+        ]
+       },
+       997
+      ]
+     },
+     "emit": "last",
+     "family_tag": "poly",
+     "step_tag": "horner_997"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 170,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "alg_horner_poly",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "mod",
+      "args": [
+       {
+        "op": "add",
+        "args": [
+         {
+          "op": "mul",
+          "args": [
+           "acc",
+           "p"
+          ]
+         },
+         "x"
+        ]
+       },
+       997
+      ]
+     },
+     "emit": "last",
+     "family_tag": "poly",
+     "step_tag": "horner_997"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 170,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "alg_alt_sum",
+   "frozen": {
+    "task_id": "alg_alt_sum",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_even_idx",
+      "args": [
+       {
+        "op": "add",
+        "args": [
+         "acc",
+         "x"
+        ]
+       },
+       {
+        "op": "sub",
+        "args": [
+         "acc",
+         "x"
+        ]
+       }
+      ]
+     },
+     "emit": "last",
+     "family_tag": "poly",
+     "step_tag": "alt_sum"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 232,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "alg_alt_sum",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_even_idx",
+      "args": [
+       {
+        "op": "add",
+        "args": [
+         "acc",
+         "x"
+        ]
+       },
+       {
+        "op": "sub",
+        "args": [
+         "acc",
+         "x"
+        ]
+       }
+      ]
+     },
+     "emit": "last",
+     "family_tag": "poly",
+     "step_tag": "alt_sum"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 232,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "alg_weighted_sum",
+   "frozen": {
+    "task_id": "alg_weighted_sum",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "add",
+      "args": [
+       "acc",
+       {
+        "op": "mul",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           "idx",
+           1
+          ]
+         },
+         "x"
+        ]
+       }
+      ]
+     },
+     "emit": "last",
+     "family_tag": "poly",
+     "step_tag": "weighted_idx"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 250,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "alg_weighted_sum",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "add",
+      "args": [
+       "acc",
+       {
+        "op": "mul",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           "idx",
+           1
+          ]
+         },
+         "x"
+        ]
+       }
+      ]
+     },
+     "emit": "last",
+     "family_tag": "poly",
+     "step_tag": "weighted_idx"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 250,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "alg_mod_prod",
+   "frozen": {
+    "task_id": "alg_mod_prod",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_1",
+     "step_ast": {
+      "op": "mod",
+      "args": [
+       {
+        "op": "mul",
+        "args": [
+         "acc",
+         {
+          "op": "add",
+          "args": [
+           "x",
+           "p"
+          ]
+         }
+        ]
+       },
+       97
+      ]
+     },
+     "emit": "last",
+     "family_tag": "poly",
+     "step_tag": "mod_prod_97"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 204,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "alg_mod_prod",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_1",
+     "step_ast": {
+      "op": "mod",
+      "args": [
+       {
+        "op": "mul",
+        "args": [
+         "acc",
+         {
+          "op": "add",
+          "args": [
+           "x",
+           "p"
+          ]
+         }
+        ]
+       },
+       97
+      ]
+     },
+     "emit": "last",
+     "family_tag": "poly",
+     "step_tag": "mod_prod_97"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 204,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "alg_prefix_poly",
+   "frozen": {
+    "task_id": "alg_prefix_poly",
+    "domain": "algebraic",
+    "out_type": "list",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "mod",
+      "args": [
+       {
+        "op": "add",
+        "args": [
+         {
+          "op": "mul",
+          "args": [
+           "acc",
+           "p"
+          ]
+         },
+         "x"
+        ]
+       },
+       997
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "poly",
+     "step_tag": "horner_997"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 61,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "extended": {
+    "task_id": "alg_prefix_poly",
+    "domain": "algebraic",
+    "out_type": "list",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "mod",
+      "args": [
+       {
+        "op": "add",
+        "args": [
+         {
+          "op": "mul",
+          "args": [
+           "acc",
+           "p"
+          ]
+         },
+         "x"
+        ]
+       },
+       997
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "poly",
+     "step_tag": "horner_997"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 61,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "alg_sum_sq_diff",
+   "frozen": {
+    "task_id": "alg_sum_sq_diff",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_pos_idx",
+      "args": [
+       {
+        "op": "add",
+        "args": [
+         "acc",
+         {
+          "op": "mul",
+          "args": [
+           {
+            "op": "sub",
+            "args": [
+             "x",
+             "prev_x"
+            ]
+           },
+           {
+            "op": "sub",
+            "args": [
+             "x",
+             "prev_x"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "acc"
+      ]
+     },
+     "emit": "last",
+     "family_tag": "poly",
+     "step_tag": "sq_diff_sum"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 280,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "alg_sum_sq_diff",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_pos_idx",
+      "args": [
+       {
+        "op": "add",
+        "args": [
+         "acc",
+         {
+          "op": "mul",
+          "args": [
+           {
+            "op": "sub",
+            "args": [
+             "x",
+             "prev_x"
+            ]
+           },
+           {
+            "op": "sub",
+            "args": [
+             "x",
+             "prev_x"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "acc"
+      ]
+     },
+     "emit": "last",
+     "family_tag": "poly",
+     "step_tag": "sq_diff_sum"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 280,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "alg_prefix_shifted_max",
+   "frozen": {
+    "task_id": "alg_prefix_shifted_max",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "add",
+      "args": [
+       "acc",
+       {
+        "op": "sub",
+        "args": [
+         "x",
+         "p"
+        ]
+       }
+      ]
+     },
+     "emit": "max_vec",
+     "family_tag": "accum",
+     "step_tag": "add_p"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 106,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "alg_prefix_shifted_max",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "add",
+      "args": [
+       "acc",
+       {
+        "op": "sub",
+        "args": [
+         "x",
+         "p"
+        ]
+       }
+      ]
+     },
+     "emit": "max_vec",
+     "family_tag": "accum",
+     "step_tag": "add_p"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 106,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "alg_poly_drawdown",
+   "frozen": {
+    "task_id": "alg_poly_drawdown",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": false,
+    "found_in": null,
+    "program": null,
+    "program_kind": null,
+    "oracle_ops": 58417,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "alg_poly_drawdown",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 4,
+    "enumerated_space": "extended",
+    "reachable": false,
+    "found_in": null,
+    "program": null,
+    "program_kind": null,
+    "oracle_ops": 215997,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 1786,
+     "two_stage": 214073
+    }
+   },
+   "verdict": "D_OUTSIDE",
+   "v2_one_shot_solve_rate": 1.0,
+   "invention_unlock": {
+    "unlocked_by": [
+     "primitives/dual_scan_drawdown_last_b",
+     "GENERIC_PIPE"
+    ],
+    "program_hash": "8ad57a759f4ce12a",
+    "verified": true
+   }
+  },
+  {
+   "task_id": "alg_clipped_rec_sum",
+   "frozen": {
+    "task_id": "alg_clipped_rec_sum",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "max",
+      "args": [
+       0,
+       {
+        "op": "sub",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           "acc",
+           "x"
+          ]
+         },
+         "p"
+        ]
+       }
+      ]
+     },
+     "emit": "sum_vec",
+     "family_tag": "cond_run",
+     "step_tag": "cusum_p"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 331,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "alg_clipped_rec_sum",
+    "domain": "algebraic",
+    "out_type": "int",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "max",
+      "args": [
+       0,
+       {
+        "op": "sub",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           "acc",
+           "x"
+          ]
+         },
+         "p"
+        ]
+       }
+      ]
+     },
+     "emit": "sum_vec",
+     "family_tag": "cond_run",
+     "step_tag": "cusum_p"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 331,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 0.8
+  },
+  {
+   "task_id": "grp_bfs_dist",
+   "frozen": {
+    "task_id": "grp_bfs_dist",
+    "domain": "graph",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "FIXPOINT_ITER",
+     "init": "src_0_else_99",
+     "agg": "nbr_min",
+     "relax": "min_self_agg_plus1",
+     "emit": "vec"
+    },
+    "program_kind": "FIXPOINT_ITER",
+    "oracle_ops": 26,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 208,
+     "two_stage": 43056
+    }
+   },
+   "extended": {
+    "task_id": "grp_bfs_dist",
+    "domain": "graph",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "FIXPOINT_ITER",
+     "init": "src_0_else_99",
+     "agg": "nbr_min",
+     "relax": "min_self_agg_plus1",
+     "emit": "vec"
+    },
+    "program_kind": "FIXPOINT_ITER",
+    "oracle_ops": 26,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 208,
+     "two_stage": 43056
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "grp_reachable_mask",
+   "frozen": {
+    "task_id": "grp_reachable_mask",
+    "domain": "graph",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "FIXPOINT_ITER",
+     "init": "src_1_else_0",
+     "agg": "nbr_max",
+     "relax": "max_self_agg",
+     "emit": "vec"
+    },
+    "program_kind": "FIXPOINT_ITER",
+    "oracle_ops": 41,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 208,
+     "two_stage": 43056
+    }
+   },
+   "extended": {
+    "task_id": "grp_reachable_mask",
+    "domain": "graph",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "FIXPOINT_ITER",
+     "init": "src_1_else_0",
+     "agg": "nbr_max",
+     "relax": "max_self_agg",
+     "emit": "vec"
+    },
+    "program_kind": "FIXPOINT_ITER",
+    "oracle_ops": 41,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 208,
+     "two_stage": 43056
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "grp_cc_min_id",
+   "frozen": {
+    "task_id": "grp_cc_min_id",
+    "domain": "graph",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "FIXPOINT_ITER",
+     "init": "node_idx",
+     "agg": "nbr_min",
+     "relax": "min_self_agg",
+     "emit": "vec"
+    },
+    "program_kind": "FIXPOINT_ITER",
+    "oracle_ops": 48,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 208,
+     "two_stage": 43056
+    }
+   },
+   "extended": {
+    "task_id": "grp_cc_min_id",
+    "domain": "graph",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "FIXPOINT_ITER",
+     "init": "node_idx",
+     "agg": "nbr_min",
+     "relax": "min_self_agg",
+     "emit": "vec"
+    },
+    "program_kind": "FIXPOINT_ITER",
+    "oracle_ops": 48,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 208,
+     "two_stage": 43056
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "grp_cc_max_val",
+   "frozen": {
+    "task_id": "grp_cc_max_val",
+    "domain": "graph",
+    "out_type": "list",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "FIXPOINT_ITER",
+     "init": "node_val",
+     "agg": "nbr_max",
+     "relax": "max_self_agg",
+     "emit": "vec"
+    },
+    "program_kind": "FIXPOINT_ITER",
+    "oracle_ops": 65,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 208,
+     "two_stage": 43056
+    }
+   },
+   "extended": {
+    "task_id": "grp_cc_max_val",
+    "domain": "graph",
+    "out_type": "list",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "FIXPOINT_ITER",
+     "init": "node_val",
+     "agg": "nbr_max",
+     "relax": "max_self_agg",
+     "emit": "vec"
+    },
+    "program_kind": "FIXPOINT_ITER",
+    "oracle_ops": 65,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 208,
+     "two_stage": 43056
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "grp_eccentricity_src",
+   "frozen": {
+    "task_id": "grp_eccentricity_src",
+    "domain": "graph",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "FIXPOINT_ITER",
+     "init": "src_0_else_99",
+     "agg": "nbr_min",
+     "relax": "min_self_agg_plus1",
+     "emit": "max_finite"
+    },
+    "program_kind": "FIXPOINT_ITER",
+    "oracle_ops": 32,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 832,
+     "two_stage": 624
+    }
+   },
+   "extended": {
+    "task_id": "grp_eccentricity_src",
+    "domain": "graph",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "FIXPOINT_ITER",
+     "init": "src_0_else_99",
+     "agg": "nbr_min",
+     "relax": "min_self_agg_plus1",
+     "emit": "max_finite"
+    },
+    "program_kind": "FIXPOINT_ITER",
+    "oracle_ops": 32,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 832,
+     "two_stage": 624
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "grp_reachable_count",
+   "frozen": {
+    "task_id": "grp_reachable_count",
+    "domain": "graph",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "FIXPOINT_ITER",
+     "init": "src_1_else_0",
+     "agg": "nbr_max",
+     "relax": "max_self_agg",
+     "emit": "sum_vec"
+    },
+    "program_kind": "FIXPOINT_ITER",
+    "oracle_ops": 94,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 832,
+     "two_stage": 624
+    }
+   },
+   "extended": {
+    "task_id": "grp_reachable_count",
+    "domain": "graph",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "FIXPOINT_ITER",
+     "init": "src_1_else_0",
+     "agg": "nbr_max",
+     "relax": "max_self_agg",
+     "emit": "sum_vec"
+    },
+    "program_kind": "FIXPOINT_ITER",
+    "oracle_ops": 94,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 832,
+     "two_stage": 624
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "grp_reachable_val_sum",
+   "frozen": {
+    "task_id": "grp_reachable_val_sum",
+    "domain": "graph",
+    "out_type": "int",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "FIXPOINT_ITER",
+      "init": "src_1_else_0",
+      "agg": "nbr_max",
+      "relax": "max_self_agg",
+      "emit": "vec"
+     },
+     "combiner": "emit_mask_sum_vals"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 914,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 832,
+     "two_stage": 624
+    }
+   },
+   "extended": {
+    "task_id": "grp_reachable_val_sum",
+    "domain": "graph",
+    "out_type": "int",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "FIXPOINT_ITER",
+      "init": "src_1_else_0",
+      "agg": "nbr_max",
+      "relax": "max_self_agg",
+      "emit": "vec"
+     },
+     "combiner": "emit_mask_sum_vals"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 914,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 832,
+     "two_stage": 624
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "grp_dist_weighted_val",
+   "frozen": {
+    "task_id": "grp_dist_weighted_val",
+    "domain": "graph",
+    "out_type": "int",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "FIXPOINT_ITER",
+      "init": "src_0_else_99",
+      "agg": "nbr_min",
+      "relax": "min_self_agg_plus1",
+      "emit": "vec"
+     },
+     "combiner": "emit_weighted_vals"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 872,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 832,
+     "two_stage": 624
+    }
+   },
+   "extended": {
+    "task_id": "grp_dist_weighted_val",
+    "domain": "graph",
+    "out_type": "int",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "FIXPOINT_ITER",
+      "init": "src_0_else_99",
+      "agg": "nbr_min",
+      "relax": "min_self_agg_plus1",
+      "emit": "vec"
+     },
+     "combiner": "emit_weighted_vals"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 872,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 832,
+     "two_stage": 624
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "grp_cc_span",
+   "frozen": {
+    "task_id": "grp_cc_span",
+    "domain": "graph",
+    "out_type": "list",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "FIXPOINT_ITER",
+      "init": "node_val",
+      "agg": "nbr_max",
+      "relax": "max_self_agg",
+      "emit": "vec"
+     },
+     "stage1b": {
+      "kind": "FIXPOINT_ITER",
+      "init": "node_val",
+      "agg": "nbr_min",
+      "relax": "min_self_agg",
+      "emit": "vec"
+     },
+     "combiner": "emit_diff_two_prims"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 8757,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 208,
+     "two_stage": 43056
+    }
+   },
+   "extended": {
+    "task_id": "grp_cc_span",
+    "domain": "graph",
+    "out_type": "list",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "FIXPOINT_ITER",
+      "init": "node_val",
+      "agg": "nbr_max",
+      "relax": "max_self_agg",
+      "emit": "vec"
+     },
+     "stage1b": {
+      "kind": "FIXPOINT_ITER",
+      "init": "node_val",
+      "agg": "nbr_min",
+      "relax": "min_self_agg",
+      "emit": "vec"
+     },
+     "combiner": "emit_diff_two_prims"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 8757,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 208,
+     "two_stage": 43056
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 0.0
+  },
+  {
+   "task_id": "grp_far_nodes_max",
+   "frozen": {
+    "task_id": "grp_far_nodes_max",
+    "domain": "graph",
+    "out_type": "int",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "FIXPOINT_ITER",
+      "init": "src_0_else_99",
+      "agg": "nbr_min",
+      "relax": "min_self_agg_plus1",
+      "emit": "vec"
+     },
+     "combiner": "emit_ge3_max_vals"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 877,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 832,
+     "two_stage": 624
+    }
+   },
+   "extended": {
+    "task_id": "grp_far_nodes_max",
+    "domain": "graph",
+    "out_type": "int",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "FIXPOINT_ITER",
+      "init": "src_0_else_99",
+      "agg": "nbr_min",
+      "relax": "min_self_agg_plus1",
+      "emit": "vec"
+     },
+     "combiner": "emit_ge3_max_vals"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 877,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 832,
+     "two_stage": 624
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "seq_prefix_sum",
+   "frozen": {
+    "task_id": "seq_prefix_sum",
+    "domain": "sequential",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "add",
+      "args": [
+       "acc",
+       "x"
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "accum",
+     "step_tag": "add"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 24,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "extended": {
+    "task_id": "seq_prefix_sum",
+    "domain": "sequential",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "add",
+      "args": [
+       "acc",
+       "x"
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "accum",
+     "step_tag": "add"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 24,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "seq_running_max",
+   "frozen": {
+    "task_id": "seq_running_max",
+    "domain": "sequential",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "first_x",
+     "step_ast": {
+      "op": "max",
+      "args": [
+       "acc",
+       "x"
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "accum",
+     "step_tag": "max"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 46,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "extended": {
+    "task_id": "seq_running_max",
+    "domain": "sequential",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "first_x",
+     "step_ast": {
+      "op": "max",
+      "args": [
+       "acc",
+       "x"
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "accum",
+     "step_tag": "max"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 46,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "seq_scan_xor",
+   "frozen": {
+    "task_id": "seq_scan_xor",
+    "domain": "sequential",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "xor",
+      "args": [
+       "acc",
+       "x"
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "accum",
+     "step_tag": "xor"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 32,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "extended": {
+    "task_id": "seq_scan_xor",
+    "domain": "sequential",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "xor",
+      "args": [
+       "acc",
+       "x"
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "accum",
+     "step_tag": "xor"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 32,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "seq_longest_nondec",
+   "frozen": {
+    "task_id": "seq_longest_nondec",
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_pos_idx",
+      "args": [
+       {
+        "op": "if_ge",
+        "args": [
+         "x",
+         "prev_x",
+         {
+          "op": "add",
+          "args": [
+           "acc",
+           1
+          ]
+         },
+         1
+        ]
+       },
+       1
+      ]
+     },
+     "emit": "max_vec",
+     "family_tag": "cond_run",
+     "step_tag": "nondec_run"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 367,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "seq_longest_nondec",
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_pos_idx",
+      "args": [
+       {
+        "op": "if_ge",
+        "args": [
+         "x",
+         "prev_x",
+         {
+          "op": "add",
+          "args": [
+           "acc",
+           1
+          ]
+         },
+         1
+        ]
+       },
+       1
+      ]
+     },
+     "emit": "max_vec",
+     "family_tag": "cond_run",
+     "step_tag": "nondec_run"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 367,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "seq_kadane_max",
+   "frozen": {
+    "task_id": "seq_kadane_max",
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "max",
+      "args": [
+       0,
+       {
+        "op": "add",
+        "args": [
+         "acc",
+         "x"
+        ]
+       }
+      ]
+     },
+     "emit": "max_vec",
+     "family_tag": "cond_run",
+     "step_tag": "kadane"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 317,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "seq_kadane_max",
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "max",
+      "args": [
+       0,
+       {
+        "op": "add",
+        "args": [
+         "acc",
+         "x"
+        ]
+       }
+      ]
+     },
+     "emit": "max_vec",
+     "family_tag": "cond_run",
+     "step_tag": "kadane"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 317,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "seq_count_cross_k",
+   "frozen": {
+    "task_id": "seq_count_cross_k",
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_pos_idx",
+      "args": [
+       {
+        "op": "if_cross_up",
+        "args": [
+         "prev_x",
+         "x",
+         "p",
+         {
+          "op": "add",
+          "args": [
+           "acc",
+           1
+          ]
+         },
+         "acc"
+        ]
+       },
+       0
+      ]
+     },
+     "emit": "last",
+     "family_tag": "cond_run",
+     "step_tag": "cross_up_p"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 520,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "seq_count_cross_k",
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_pos_idx",
+      "args": [
+       {
+        "op": "if_cross_up",
+        "args": [
+         "prev_x",
+         "x",
+         "p",
+         {
+          "op": "add",
+          "args": [
+           "acc",
+           1
+          ]
+         },
+         "acc"
+        ]
+       },
+       0
+      ]
+     },
+     "emit": "last",
+     "family_tag": "cond_run",
+     "step_tag": "cross_up_p"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 520,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "seq_max_drawdown",
+   "frozen": {
+    "task_id": "seq_max_drawdown",
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "first_x",
+      "step_ast": {
+       "op": "max",
+       "args": [
+        "acc",
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "accum",
+      "step_tag": "max"
+     },
+     "combiner": "emit_max_z_minus_x"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 740,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "seq_max_drawdown",
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "first_x",
+      "step_ast": {
+       "op": "max",
+       "args": [
+        "acc",
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "accum",
+      "step_tag": "max"
+     },
+     "combiner": "emit_max_z_minus_x"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 740,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "seq_window_k_max_sum",
+   "frozen": {
+    "task_id": "seq_window_k_max_sum",
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "WINDOW_REDUCE",
+     "win_mode": "param_k",
+     "agg": "sum",
+     "emit": "max_vec"
+    },
+    "program_kind": "WINDOW_REDUCE",
+    "oracle_ops": 621,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "seq_window_k_max_sum",
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "WINDOW_REDUCE",
+     "win_mode": "param_k",
+     "agg": "sum",
+     "emit": "max_vec"
+    },
+    "program_kind": "WINDOW_REDUCE",
+    "oracle_ops": 621,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "seq_prefix_range_span",
+   "frozen": {
+    "task_id": "seq_prefix_range_span",
+    "domain": "sequential",
+    "out_type": "list",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "first_x",
+      "step_ast": {
+       "op": "max",
+       "args": [
+        "acc",
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "accum",
+      "step_tag": "max"
+     },
+     "stage1b": {
+      "kind": "SEQ_SCAN",
+      "init": "first_x",
+      "step_ast": {
+       "op": "min",
+       "args": [
+        "acc",
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "accum",
+      "step_tag": "min"
+     },
+     "combiner": "emit_diff_two_prims"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 2593,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "extended": {
+    "task_id": "seq_prefix_range_span",
+    "domain": "sequential",
+    "out_type": "list",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "first_x",
+      "step_ast": {
+       "op": "max",
+       "args": [
+        "acc",
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "accum",
+      "step_tag": "max"
+     },
+     "stage1b": {
+      "kind": "SEQ_SCAN",
+      "init": "first_x",
+      "step_ast": {
+       "op": "min",
+       "args": [
+        "acc",
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "accum",
+      "step_tag": "min"
+     },
+     "combiner": "emit_diff_two_prims"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 2593,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "seq_longest_above_half_rmax",
+   "frozen": {
+    "task_id": "seq_longest_above_half_rmax",
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "first_x",
+      "step_ast": {
+       "op": "max",
+       "args": [
+        "acc",
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "accum",
+      "step_tag": "max"
+     },
+     "combiner": "pipe_above_half_z",
+     "stage2": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_gt",
+       "args": [
+        "x",
+        "p",
+        {
+         "op": "add",
+         "args": [
+          "acc",
+          1
+         ]
+        },
+        0
+       ]
+      },
+      "emit": "max_vec",
+      "family_tag": "cond_run",
+      "step_tag": "debounce_gt_p"
+     }
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 7254,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "seq_longest_above_half_rmax",
+    "domain": "sequential",
+    "out_type": "int",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "first_x",
+      "step_ast": {
+       "op": "max",
+       "args": [
+        "acc",
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "accum",
+      "step_tag": "max"
+     },
+     "combiner": "pipe_above_half_z",
+     "stage2": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_gt",
+       "args": [
+        "x",
+        "p",
+        {
+         "op": "add",
+         "args": [
+          "acc",
+          1
+         ]
+        },
+        0
+       ]
+      },
+      "emit": "max_vec",
+      "family_tag": "cond_run",
+      "step_tag": "debounce_gt_p"
+     }
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 7254,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "dyn_ewma_track",
+   "frozen": {
+    "task_id": "dyn_ewma_track",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_pos_idx",
+      "args": [
+       {
+        "op": "floordiv",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           {
+            "op": "mul",
+            "args": [
+             "acc",
+             {
+              "op": "sub",
+              "args": [
+               100,
+               "p"
+              ]
+             }
+            ]
+           },
+           {
+            "op": "mul",
+            "args": [
+             "x",
+             "p"
+            ]
+           }
+          ]
+         },
+         100
+        ]
+       },
+       "x"
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "adaptive",
+     "step_tag": "ewma_100"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 144,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "extended": {
+    "task_id": "dyn_ewma_track",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_pos_idx",
+      "args": [
+       {
+        "op": "floordiv",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           {
+            "op": "mul",
+            "args": [
+             "acc",
+             {
+              "op": "sub",
+              "args": [
+               100,
+               "p"
+              ]
+             }
+            ]
+           },
+           {
+            "op": "mul",
+            "args": [
+             "x",
+             "p"
+            ]
+           }
+          ]
+         },
+         100
+        ]
+       },
+       "x"
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "adaptive",
+     "step_tag": "ewma_100"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 144,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "dyn_cusum_pos",
+   "frozen": {
+    "task_id": "dyn_cusum_pos",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "max",
+      "args": [
+       0,
+       {
+        "op": "sub",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           "acc",
+           "x"
+          ]
+         },
+         "p"
+        ]
+       }
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "cond_run",
+     "step_tag": "cusum_p"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 101,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "extended": {
+    "task_id": "dyn_cusum_pos",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "max",
+      "args": [
+       0,
+       {
+        "op": "sub",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           "acc",
+           "x"
+          ]
+         },
+         "p"
+        ]
+       }
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "cond_run",
+     "step_tag": "cusum_p"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 101,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "dyn_peak_decay",
+   "frozen": {
+    "task_id": "dyn_peak_decay",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_pos_idx",
+      "args": [
+       {
+        "op": "max",
+        "args": [
+         "x",
+         {
+          "op": "sub",
+          "args": [
+           "acc",
+           "p"
+          ]
+         }
+        ]
+       },
+       "x"
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "adaptive",
+     "step_tag": "peak_decay"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 152,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "extended": {
+    "task_id": "dyn_peak_decay",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 1,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_pos_idx",
+      "args": [
+       {
+        "op": "max",
+        "args": [
+         "x",
+         {
+          "op": "sub",
+          "args": [
+           "acc",
+           "p"
+          ]
+         }
+        ]
+       },
+       "x"
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "adaptive",
+     "step_tag": "peak_decay"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 152,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "dyn_hysteresis_latch",
+   "frozen": {
+    "task_id": "dyn_hysteresis_latch",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_ge",
+      "args": [
+       "x",
+       "p",
+       1,
+       {
+        "op": "if_ge",
+        "args": [
+         {
+          "op": "neg",
+          "args": [
+           "p"
+          ]
+         },
+         "x",
+         0,
+         "acc"
+        ]
+       }
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "adaptive",
+     "step_tag": "hysteresis"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 176,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "extended": {
+    "task_id": "dyn_hysteresis_latch",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_ge",
+      "args": [
+       "x",
+       "p",
+       1,
+       {
+        "op": "if_ge",
+        "args": [
+         {
+          "op": "neg",
+          "args": [
+           "p"
+          ]
+         },
+         "x",
+         0,
+         "acc"
+        ]
+       }
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "adaptive",
+     "step_tag": "hysteresis"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 176,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "dyn_debounce_k",
+   "frozen": {
+    "task_id": "dyn_debounce_k",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_gt",
+      "args": [
+       "x",
+       "p",
+       {
+        "op": "add",
+        "args": [
+         "acc",
+         1
+        ]
+       },
+       0
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "cond_run",
+     "step_tag": "debounce_gt_p"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 120,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "extended": {
+    "task_id": "dyn_debounce_k",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "if_gt",
+      "args": [
+       "x",
+       "p",
+       {
+        "op": "add",
+        "args": [
+         "acc",
+         1
+        ]
+       },
+       0
+      ]
+     },
+     "emit": "vec",
+     "family_tag": "cond_run",
+     "step_tag": "debounce_gt_p"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 120,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "dyn_max_cusum_shock",
+   "frozen": {
+    "task_id": "dyn_max_cusum_shock",
+    "domain": "dynamic",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "max",
+      "args": [
+       0,
+       {
+        "op": "sub",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           "acc",
+           "x"
+          ]
+         },
+         "p"
+        ]
+       }
+      ]
+     },
+     "emit": "max_vec",
+     "family_tag": "cond_run",
+     "step_tag": "cusum_p"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 329,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "dyn_max_cusum_shock",
+    "domain": "dynamic",
+    "out_type": "int",
+    "tier": 2,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "single",
+    "program": {
+     "kind": "SEQ_SCAN",
+     "init": "const_0",
+     "step_ast": {
+      "op": "max",
+      "args": [
+       0,
+       {
+        "op": "sub",
+        "args": [
+         {
+          "op": "add",
+          "args": [
+           "acc",
+           "x"
+          ]
+         },
+         "p"
+        ]
+       }
+      ]
+     },
+     "emit": "max_vec",
+     "family_tag": "cond_run",
+     "step_tag": "cusum_p"
+    },
+    "program_kind": "SEQ_SCAN",
+    "oracle_ops": 329,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 1.0
+  },
+  {
+   "task_id": "dyn_ewma_residual_abs",
+   "frozen": {
+    "task_id": "dyn_ewma_residual_abs",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_pos_idx",
+       "args": [
+        {
+         "op": "floordiv",
+         "args": [
+          {
+           "op": "add",
+           "args": [
+            {
+             "op": "mul",
+             "args": [
+              "acc",
+              {
+               "op": "sub",
+               "args": [
+                100,
+                "p"
+               ]
+              }
+             ]
+            },
+            {
+             "op": "mul",
+             "args": [
+              "x",
+              "p"
+             ]
+            }
+           ]
+          },
+          100
+         ]
+        },
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "adaptive",
+      "step_tag": "ewma_100"
+     },
+     "combiner": "emit_abs_x_minus_z"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 304,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "extended": {
+    "task_id": "dyn_ewma_residual_abs",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_pos_idx",
+       "args": [
+        {
+         "op": "floordiv",
+         "args": [
+          {
+           "op": "add",
+           "args": [
+            {
+             "op": "mul",
+             "args": [
+              "acc",
+              {
+               "op": "sub",
+               "args": [
+                100,
+                "p"
+               ]
+              }
+             ]
+            },
+            {
+             "op": "mul",
+             "args": [
+              "x",
+              "p"
+             ]
+            }
+           ]
+          },
+          100
+         ]
+        },
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "adaptive",
+      "step_tag": "ewma_100"
+     },
+     "combiner": "emit_abs_x_minus_z"
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 304,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 0.6
+  },
+  {
+   "task_id": "dyn_adaptive_cusum",
+   "frozen": {
+    "task_id": "dyn_adaptive_cusum",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_pos_idx",
+       "args": [
+        {
+         "op": "floordiv",
+         "args": [
+          {
+           "op": "add",
+           "args": [
+            {
+             "op": "mul",
+             "args": [
+              "acc",
+              {
+               "op": "sub",
+               "args": [
+                100,
+                "p"
+               ]
+              }
+             ]
+            },
+            {
+             "op": "mul",
+             "args": [
+              "x",
+              "p"
+             ]
+            }
+           ]
+          },
+          100
+         ]
+        },
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "adaptive",
+      "step_tag": "ewma_100"
+     },
+     "combiner": "pipe_x_minus_z",
+     "stage2": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "max",
+       "args": [
+        0,
+        {
+         "op": "sub",
+         "args": [
+          {
+           "op": "add",
+           "args": [
+            "acc",
+            "x"
+           ]
+          },
+          "p"
+         ]
+        }
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "cond_run",
+      "step_tag": "cusum_p"
+     }
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 44592,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "extended": {
+    "task_id": "dyn_adaptive_cusum",
+    "domain": "dynamic",
+    "out_type": "list",
+    "tier": 3,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_pos_idx",
+       "args": [
+        {
+         "op": "floordiv",
+         "args": [
+          {
+           "op": "add",
+           "args": [
+            {
+             "op": "mul",
+             "args": [
+              "acc",
+              {
+               "op": "sub",
+               "args": [
+                100,
+                "p"
+               ]
+              }
+             ]
+            },
+            {
+             "op": "mul",
+             "args": [
+              "x",
+              "p"
+             ]
+            }
+           ]
+          },
+          100
+         ]
+        },
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "adaptive",
+      "step_tag": "ewma_100"
+     },
+     "combiner": "pipe_x_minus_z",
+     "stage2": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "max",
+       "args": [
+        0,
+        {
+         "op": "sub",
+         "args": [
+          {
+           "op": "add",
+           "args": [
+            "acc",
+            "x"
+           ]
+          },
+          "p"
+         ]
+        }
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "cond_run",
+      "step_tag": "cusum_p"
+     }
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 44592,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 160,
+     "two_stage": 44800
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 0.4
+  },
+  {
+   "task_id": "dyn_regime_switch_count",
+   "frozen": {
+    "task_id": "dyn_regime_switch_count",
+    "domain": "dynamic",
+    "out_type": "int",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "acc"
+         ]
+        }
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "adaptive",
+      "step_tag": "hysteresis"
+     },
+     "combiner": "pipe_direct",
+     "stage2": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_pos_idx",
+       "args": [
+        {
+         "op": "add",
+         "args": [
+          "acc",
+          {
+           "op": "mul",
+           "args": [
+            {
+             "op": "sub",
+             "args": [
+              "x",
+              "prev_x"
+             ]
+            },
+            {
+             "op": "sub",
+             "args": [
+              "x",
+              "prev_x"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        "acc"
+       ]
+      },
+      "emit": "last",
+      "family_tag": "poly",
+      "step_tag": "sq_diff_sum"
+     }
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 64049,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "dyn_regime_switch_count",
+    "domain": "dynamic",
+    "out_type": "int",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_ge",
+       "args": [
+        "x",
+        "p",
+        1,
+        {
+         "op": "if_ge",
+         "args": [
+          {
+           "op": "neg",
+           "args": [
+            "p"
+           ]
+          },
+          "x",
+          0,
+          "acc"
+         ]
+        }
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "adaptive",
+      "step_tag": "hysteresis"
+     },
+     "combiner": "pipe_direct",
+     "stage2": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_pos_idx",
+       "args": [
+        {
+         "op": "add",
+         "args": [
+          "acc",
+          {
+           "op": "mul",
+           "args": [
+            {
+             "op": "sub",
+             "args": [
+              "x",
+              "prev_x"
+             ]
+            },
+            {
+             "op": "sub",
+             "args": [
+              "x",
+              "prev_x"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        "acc"
+       ]
+      },
+      "emit": "last",
+      "family_tag": "poly",
+      "step_tag": "sq_diff_sum"
+     }
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 64049,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 0.2
+  },
+  {
+   "task_id": "dyn_shock_persistence_max",
+   "frozen": {
+    "task_id": "dyn_shock_persistence_max",
+    "domain": "dynamic",
+    "out_type": "int",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_pos_idx",
+       "args": [
+        {
+         "op": "floordiv",
+         "args": [
+          {
+           "op": "add",
+           "args": [
+            {
+             "op": "mul",
+             "args": [
+              "acc",
+              {
+               "op": "sub",
+               "args": [
+                100,
+                "p"
+               ]
+              }
+             ]
+            },
+            {
+             "op": "mul",
+             "args": [
+              "x",
+              "p"
+             ]
+            }
+           ]
+          },
+          100
+         ]
+        },
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "adaptive",
+      "step_tag": "ewma_100"
+     },
+     "combiner": "pipe_x_minus_z",
+     "stage2": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_gt",
+       "args": [
+        "x",
+        "p",
+        {
+         "op": "add",
+         "args": [
+          "acc",
+          1
+         ]
+        },
+        0
+       ]
+      },
+      "emit": "max_vec",
+      "family_tag": "cond_run",
+      "step_tag": "debounce_gt_p"
+     }
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 54967,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "extended": {
+    "task_id": "dyn_shock_persistence_max",
+    "domain": "dynamic",
+    "out_type": "int",
+    "tier": 4,
+    "enumerated_space": "frozen",
+    "reachable": true,
+    "found_in": "two_stage",
+    "program": {
+     "kind": "TWO_STAGE_COMP",
+     "stage1": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_pos_idx",
+       "args": [
+        {
+         "op": "floordiv",
+         "args": [
+          {
+           "op": "add",
+           "args": [
+            {
+             "op": "mul",
+             "args": [
+              "acc",
+              {
+               "op": "sub",
+               "args": [
+                100,
+                "p"
+               ]
+              }
+             ]
+            },
+            {
+             "op": "mul",
+             "args": [
+              "x",
+              "p"
+             ]
+            }
+           ]
+          },
+          100
+         ]
+        },
+        "x"
+       ]
+      },
+      "emit": "vec",
+      "family_tag": "adaptive",
+      "step_tag": "ewma_100"
+     },
+     "combiner": "pipe_x_minus_z",
+     "stage2": {
+      "kind": "SEQ_SCAN",
+      "init": "const_0",
+      "step_ast": {
+       "op": "if_gt",
+       "args": [
+        "x",
+        "p",
+        {
+         "op": "add",
+         "args": [
+          "acc",
+          1
+         ]
+        },
+        0
+       ]
+      },
+      "emit": "max_vec",
+      "family_tag": "cond_run",
+      "step_tag": "debounce_gt_p"
+     }
+    },
+    "program_kind": "TWO_STAGE_COMP",
+    "oracle_ops": 54967,
+    "near_misses": 0,
+    "space_sizes": {
+     "single": 628,
+     "two_stage": 57760
+    }
+   },
+   "verdict": "R_FROZEN",
+   "v2_one_shot_solve_rate": 0.0
+  }
+ ],
+ "classification": {
+  "A_search_failure": [
+   "grp_cc_span",
+   "dyn_adaptive_cusum",
+   "dyn_regime_switch_count",
+   "dyn_shock_persistence_max"
+  ],
+  "R_found": [
+   "alg_sum_all",
+   "alg_horner_poly",
+   "alg_alt_sum",
+   "alg_weighted_sum",
+   "alg_mod_prod",
+   "alg_prefix_poly",
+   "alg_sum_sq_diff",
+   "alg_prefix_shifted_max",
+   "alg_clipped_rec_sum",
+   "grp_bfs_dist",
+   "grp_reachable_mask",
+   "grp_cc_min_id",
+   "grp_cc_max_val",
+   "grp_eccentricity_src",
+   "grp_reachable_count",
+   "grp_reachable_val_sum",
+   "grp_dist_weighted_val",
+   "grp_far_nodes_max",
+   "seq_prefix_sum",
+   "seq_running_max",
+   "seq_scan_xor",
+   "seq_longest_nondec",
+   "seq_kadane_max",
+   "seq_count_cross_k",
+   "seq_max_drawdown",
+   "seq_window_k_max_sum",
+   "seq_prefix_range_span",
+   "seq_longest_above_half_rmax",
+   "dyn_ewma_track",
+   "dyn_cusum_pos",
+   "dyn_peak_decay",
+   "dyn_hysteresis_latch",
+   "dyn_debounce_k",
+   "dyn_max_cusum_shock",
+   "dyn_ewma_residual_abs"
+  ],
+  "M_missing_primitive": [
+   "alg_poly_drawdown"
+  ],
+  "C_outside_frozen_architecture": [
+   "alg_poly_drawdown"
+  ],
+  "D_outside_all_programs": []
+ },
+ "classification_note": "A = witness exists but one-shot V2 search often fails; M = only reachable after invention; C = outside frozen architecture; D = no task is demonstrably outside every finite program."
+}

@@ -1,0 +1,663 @@
+{
+ "schema": "cain42.rsi.second_order_results.v1",
+ "generated_at": "2026-12-11T23:04:46Z",
+ "git_commit": "857f124721be3b5f14e69f5b633919d08d8af611",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "salts": {
+  "A": {
+   "n": 30,
+   "P1_V2_vs_AI_SG": {
+    "n": 30,
+    "mean": 0.073333,
+    "sd": 0.025371,
+    "ci95": [
+     0.063861,
+     0.082806
+    ],
+    "t": 15.832
+   },
+   "P2_V2_vs_HUMAN": {
+    "n": 30,
+    "mean": 0.138889,
+    "sd": 0.042959,
+    "ci95": [
+     0.12285,
+     0.154928
+    ],
+    "t": 17.708
+   },
+   "full_ops_ratio_vs_AI_SG": 0.6958,
+   "full_ops_ratio_vs_HUMAN": 1.3286,
+   "V2_false_positives": 0,
+   "pass": true,
+   "secondary": {
+    "S1_invention": {
+     "n": 30,
+     "mean": 0.102222,
+     "sd": 0.024656,
+     "ci95": [
+      0.093017,
+      0.111428
+     ],
+     "t": 22.708
+    },
+    "S2_inheritance": {
+     "n": 30,
+     "mean": 0.033333,
+     "sd": 0.0,
+     "ci95": [
+      0.033333,
+      0.033333
+     ],
+     "t": null
+    },
+    "S3_adaptive": {
+     "n": 30,
+     "mean": -0.003333,
+     "sd": 0.013419,
+     "ci95": [
+      -0.008344,
+      0.001677
+     ],
+     "t": -1.361
+    },
+    "S4_transfer": {
+     "n": 30,
+     "mean": 0.103333,
+     "sd": 0.080872,
+     "ci95": [
+      0.073139,
+      0.133528
+     ],
+     "t": 6.998
+    },
+    "S5_HDA_replication": {
+     "n": 30,
+     "mean": 0.065556,
+     "sd": 0.043314,
+     "ci95": [
+      0.049384,
+      0.081728
+     ],
+     "t": 8.29
+    },
+    "random_control": {
+     "n": 30,
+     "mean": 0.093333,
+     "sd": 0.042345,
+     "ci95": [
+      0.077523,
+      0.109143
+     ],
+     "t": 12.072
+    }
+   }
+  },
+  "B": {
+   "n": 30,
+   "P1_V2_vs_AI_SG": {
+    "n": 30,
+    "mean": 0.073333,
+    "sd": 0.023813,
+    "ci95": [
+     0.064442,
+     0.082224
+    ],
+    "t": 16.868
+   },
+   "P2_V2_vs_HUMAN": {
+    "n": 30,
+    "mean": 0.147778,
+    "sd": 0.043491,
+    "ci95": [
+     0.13154,
+     0.164016
+    ],
+    "t": 18.611
+   },
+   "full_ops_ratio_vs_AI_SG": 0.7009,
+   "full_ops_ratio_vs_HUMAN": 1.3077,
+   "V2_false_positives": 0,
+   "pass": true,
+   "secondary": {
+    "S1_invention": {
+     "n": 30,
+     "mean": 0.104444,
+     "sd": 0.024343,
+     "ci95": [
+      0.095356,
+      0.113533
+     ],
+     "t": 23.5
+    },
+    "S2_inheritance": {
+     "n": 30,
+     "mean": 0.033333,
+     "sd": 0.0,
+     "ci95": [
+      0.033333,
+      0.033333
+     ],
+     "t": null
+    },
+    "S3_adaptive": {
+     "n": 30,
+     "mean": -0.003333,
+     "sd": 0.010171,
+     "ci95": [
+      -0.007131,
+      0.000464
+     ],
+     "t": -1.795
+    },
+    "S4_transfer": {
+     "n": 30,
+     "mean": 0.103333,
+     "sd": 0.115917,
+     "ci95": [
+      0.060054,
+      0.146613
+     ],
+     "t": 4.883
+    },
+    "S5_HDA_replication": {
+     "n": 30,
+     "mean": 0.074444,
+     "sd": 0.053019,
+     "ci95": [
+      0.054649,
+      0.09424
+     ],
+     "t": 7.691
+    },
+    "random_control": {
+     "n": 30,
+     "mean": 0.098889,
+     "sd": 0.028343,
+     "ci95": [
+      0.088307,
+      0.109471
+     ],
+     "t": 19.11
+    }
+   }
+  }
+ },
+ "rsi_salts": {
+  "A": {
+   "R1_RECURSIVE_vs_FROZEN": {
+    "n": 20,
+    "mean": 0.0175,
+    "sd": 0.043755,
+    "ci95": [
+     -0.002978,
+     0.037978
+    ],
+    "t": 1.789
+   },
+   "R2_RECURSIVE_vs_SINGLE": {
+    "n": 20,
+    "mean": 0.01,
+    "sd": 0.044721,
+    "ci95": [
+     -0.01093,
+     0.03093
+    ],
+    "t": 1.0
+   },
+   "R3_RECURSIVE_vs_RANDOM": {
+    "n": 20,
+    "mean": 0.08,
+    "sd": 0.158446,
+    "ci95": [
+     0.005846,
+     0.154154
+    ],
+    "t": 2.258
+   },
+   "false_positives": 0,
+   "pass": false
+  },
+  "B": {
+   "R1_RECURSIVE_vs_FROZEN": {
+    "n": 20,
+    "mean": 0.02,
+    "sd": 0.049736,
+    "ci95": [
+     -0.003277,
+     0.043277
+    ],
+    "t": 1.798
+   },
+   "R2_RECURSIVE_vs_SINGLE": {
+    "n": 20,
+    "mean": 0.02,
+    "sd": 0.059383,
+    "ci95": [
+     -0.007792,
+     0.047792
+    ],
+    "t": 1.506
+   },
+   "R3_RECURSIVE_vs_RANDOM": {
+    "n": 20,
+    "mean": 0.08,
+    "sd": 0.14455,
+    "ci95": [
+     0.012349,
+     0.147651
+    ],
+    "t": 2.475
+   },
+   "false_positives": 0,
+   "pass": false
+  }
+ },
+ "verdicts": {
+  "V2": "V2_BEATS_AI_SG_AND_HUMAN_DESIGN",
+  "RSI": "SECOND_ORDER_RSI_NOT_SUPPORTED"
+ },
+ "exploratory_from_weak": {
+  "note": "EXPLORATORY, development seeds only. Not part of the frozen confirmatory RSI decision.",
+  "seeds": [
+   550679,
+   609532,
+   591721,
+   580653,
+   586708,
+   588366
+  ],
+  "summary": {
+   "FROZEN_WEAK": {
+    "n": 6,
+    "final_process_solve": 0.5583,
+    "trajectory_mean": [
+     0.55,
+     0.55,
+     0.5833,
+     0.6833,
+     0.6667,
+     0.6,
+     0.75,
+     0.5667
+    ],
+    "adoptions": [
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.65,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.65,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.65,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.65,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.65,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.65,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     }
+    ]
+   },
+   "SINGLE_WEAK": {
+    "n": 6,
+    "final_process_solve": 0.5583,
+    "trajectory_mean": [
+     0.55,
+     0.55,
+     0.5833,
+     0.6833,
+     0.6833,
+     0.6,
+     0.75,
+     0.5667
+    ],
+    "adoptions": [
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.65,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.85,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.65,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": true,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.85,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.65,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.85,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     }
+    ]
+   },
+   "RECURSIVE_WEAK": {
+    "n": 6,
+    "final_process_solve": 0.575,
+    "trajectory_mean": [
+     0.55,
+     0.55,
+     0.5833,
+     0.7,
+     0.6833,
+     0.6,
+     0.75,
+     0.5667
+    ],
+    "adoptions": [
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.65,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.85,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.65,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": true,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.85,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.65,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": false,
+      "v2_invent": false
+     },
+     {
+      "screening_mode": "fail_fast_1ex",
+      "dedup_semantics": true,
+      "diag_prior_strength": 0.85,
+      "memory_boost": 0.25,
+      "use_lifted_schemas": false,
+      "compose_budget_frac": 0.35,
+      "adv_screen_first": true,
+      "stream_mode": "budget_filled",
+      "two_cap": 2000,
+      "virtual_stage1": true,
+      "virt_k": 8,
+      "v2_mode": true,
+      "v2_phase_a": 1.0,
+      "v2_phase_b": 0.0,
+      "v2_phase_c": 0.0,
+      "v2_failure_guided": true,
+      "v2_invent": false
+     }
+    ]
+   }
+  }
+ }
+}
