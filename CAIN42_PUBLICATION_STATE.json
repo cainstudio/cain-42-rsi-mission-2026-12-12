@@ -1,0 +1,343 @@
+{
+ "schema": "cain42.publication_state.v1",
+ "generated_at": "2026-12-08T00:46:54Z",
+ "authority": "This file is the canonical public research-state manifest. Website copies are generated from it; a website must not invent a different latest record.",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "scientific_status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL",
+  "LEVEL_E": "NOT ESTABLISHED"
+ },
+ "current_experiment": {
+  "id": "KSR-22R",
+  "title": "Candidate-level cross-fitted admission and the difficulty-controlled selector-signal gate",
+  "class": "confirmatory run, unsealed, negative on selector signal",
+  "sealed": false,
+  "seal": null,
+  "record": "cain-42-independent-review/experiments/ksr22r",
+  "result": "Signal gate FAILS: partial r(validation, future | difficulty) = -0.0686; CFA 0.5357 < PRIOR 0.7347; random admission best at 0.8350 (coverage dominates)."
+ },
+ "latest_sealed_experiment": {
+  "id": "KSR-92",
+  "seal": "OMEGA-000002065",
+  "seal_verdict": "ALLOWED",
+  "merkle_root": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa"
+ },
+ "latest_omega_seal": "OMEGA-000002065",
+ "latest_omega_seal_kind": "experiment seal (KSR-92)",
+ "latest_omega_seal_status": "ALLOWED",
+ "latest_omega_seal_any": "OMEGA-000002069",
+ "latest_omega_seal_any_kind": "content ledger (infrastructure, not a scientific experiment)",
+ "latest_omega_seal_any_status": "ALLOWED",
+ "latest_omega_seal_disambiguation": "OMEGA-000002069 is newer than the KSR-92 experiment seal but seals a content ledger, not an experiment. A site that labels 2069 as the latest experiment would be wrong; a site that labels 2065 as the newest seal of any kind would also be wrong.",
+ "infrastructure_mission": {
+  "id": "KSR-93",
+  "title": "Three-site zero-trust public evidence and third-party audit readiness",
+  "class": "infrastructure / audit remediation",
+  "new_scientific_claim": false,
+  "note": "KSR-93 does not create or promote a scientific result. It hardens verification, reconciles public surfaces and publishes audit tooling."
+ },
+ "external_reviewers": 1,
+ "external_replications": 0,
+ "review_milestones": {
+  "ready_for_independent_review": true,
+  "independently_reviewed": false,
+  "independently_replicated": false,
+  "independently_reviewed_note": "CORRECTED 2026-12-11: there is 1 paid, scoped, signed offline artifact review. Reviewer independence is NOT ESTABLISHED (reviewer_independence_verified=false). It is not an independent live-engine reproduction and not an independent review in the scientific sense.",
+  "external_review_scope": [
+   "cainstudio/cain-42-algorithmic-rsi-evidence (3/3 packaging tests, 34/34 standalone offline bundle verifiers, negative tamper rejection)",
+   "cainstudio/cain42-ksr81r-engine-replay (10/10 offline seal & statistical checks across seeds 1000-1007)"
+  ],
+  "independently_replicated_offline_artifact_statistical": false,
+  "independently_replicated_note": "CORRECTED 2026-12-11: independent replications remain 0. The signed review recomputed hashes and statistics at the record level; it did not execute the withheld engine or independently generate tasks. 91 of its 165 logged checks were file-presence checks with 0 manifest hashes.",
+  "withheld_source_live_engine_reexecutions": 0,
+  "independence_verified": false
+ },
+ "strongest_claim": {
+  "text": "Certified out-of-closure primitive invention and first-order inheritance on constructed substrates",
+  "experiment": "KSR-83",
+  "effect": "+0.398 (95% CI +0.316 to +0.481, p=3.2e-08)",
+  "classification": "SUPPORTED BUT PRELIMINARY",
+  "seal": "OMEGA-000002051",
+  "seal_verdict": "DENIED",
+  "seal_note": "The KSR-83 seal was denied; the result is published as a record without an ALLOWED seal."
+ },
+ "negative_findings": [
+  "Second-order meta-improvement: NOT ESTABLISHED (KSR-83 H3/H4 blocked; KSR-92 H8 p=0.071, Holm=0.71).",
+  "Generational compounding: NOT ESTABLISHED; KSR-83 late-minus-early is negative (-0.225).",
+  "Cross-domain transfer: NOT ESTABLISHED; null or negative.",
+  "KSR-83 OMEGA seal verdict is DENIED; this is preserved, not hidden.",
+  "KSR-22: evolving the meta-selector did not improve future first-order improvements; failure memory did not help; generational slope negative.",
+  "KSR-22R: candidate-level validation did not predict future gain beyond difficulty (partial r -0.069); random admission achieved the highest held-out coverage."
+ ],
+ "known_limitations": [
+  "Engine source withheld; record-level verification only.",
+  "Tasks are constructed by the same programme; no external task generator has been used for a CAIN result.",
+  "No blinded external judge.",
+  "No independent review and no independent replication.",
+  "Operator-held keys; the trust anchor is not externally pinned.",
+  "A valid seal proves integrity at sealing time, not scientific truth.",
+  "KSR-22 is an independent reimplementation of the KSR-21 task concept; the withheld KSR-21 engine was not re-run."
+ ],
+ "repositories": {
+  "independent_review": "https://github.com/cainstudio/cain-42-independent-review",
+  "main": "https://github.com/cainstudio/Cain-42"
+ },
+ "auditor_entry_point": "https://cainstudio.online/independent-review.html",
+ "sites": {
+  "cainstudio": {
+   "role": "hosted control plane and managed CAIN-42 product experience",
+   "url": "https://cainstudio.online"
+  },
+  "mcpgate": {
+   "role": "self-hosted authorization and execution-enforcement boundary",
+   "url": "https://mcpgate.online"
+  },
+  "clawx": {
+   "role": "public evidence registry and agent-facing governance interface",
+   "url": "https://clawx.click"
+  }
+ },
+ "source_of_truth": {
+  "sealed_record": "cain-42-independent-review/evidence/ksr92/KSR92_OMEGA_SEAL.json",
+  "claim_register": "cain-42-independent-review/RSI_CLAIM_REGISTER.md",
+  "evidence_index": "cain-42-independent-review/SCIENTIFIC_EVIDENCE_INDEX.json"
+ },
+ "ksr22": {
+  "status": "UNSEALED_CONFIRMATORY_NEGATIVE_ON_SECOND_ORDER",
+  "external_review": "NOT_OBTAINED",
+  "external_replication": "NONE",
+  "verifier": "cain-42-independent-review/experiments/ksr22/verify_ksr22_offline.py"
+ },
+ "ksr22r": {
+  "status": "UNSEALED_CONFIRMATORY_NEGATIVE_ON_SELECTOR_SIGNAL",
+  "external_review": "NOT_OBTAINED",
+  "external_replication": "NONE",
+  "verifier": "cain-42-independent-review/experiments/ksr22r/verify_ksr22r_offline.py"
+ },
+ "current_unsealed_campaign": {
+  "id": "KSR-109",
+  "title": "ACTIVE-PROBE: query-by-committee probe design for partition identification",
+  "class": "unsealed confirmatory campaign",
+  "status": "PARTIALLY_SUPPORTED",
+  "sealed": false,
+  "seal": null,
+  "merkle_root": "12774202ae72898d602d82e2dbf6d93f7699b8b55bdf5d132ffa0c525ab7ead0",
+  "bundle": "https://clawx.click/evidence/ksr109-active-probe-2026-12-08/",
+  "verifier": "clawx-site/evidence/ksr109-active-probe-2026-12-08/verify_ksr109_offline.py",
+  "verification": "53/53 checks, 0 failures",
+  "external_review": "NOT_OBTAINED_FOR_THIS_CAMPAIGN",
+  "external_replications": 0,
+  "headline": "TWO_ACTIVE 0.9232 vs ONE 0.7057 vs FIXED 0.2435; active one-probe not better than random; -0.0612 vs oracle."
+ },
+ "ksr96": {
+  "id": "KSR-96",
+  "title": "GAP-OP: diagnosis-conditioned primitive synthesis, governed inheritance, and a preregistered test of second-order compounding",
+  "class": "unsealed confirmatory campaign",
+  "status": "READY_FOR_INDEPENDENT_REVIEW",
+  "sealed": false,
+  "seal": null,
+  "seal_note": "No OMEGA seal was requested or allocated. The bundle carries a local Ed25519 integrity signature only.",
+  "merkle_root": "d5d42012ca8c474fc32b5fdaada2e32c76c695fd2accc7f2f0f8fa79a99b5fab",
+  "bundle": "https://clawx.click/evidence/ksr96-gapop-diagnosis-conditioned-primitive-synthesis-2026-12-07/",
+  "verifier": "clawx-site/evidence/ksr96-gapop-diagnosis-conditioned-primitive-synthesis-2026-12-07/verify_ksr96_offline.py",
+  "verification": "382/382 checks, 0 failures; tamper 3/3 rejected",
+  "external_review": "NOT_OBTAINED",
+  "external_replications": 0,
+  "headline": "G0 0.20 -> G1 0.40 -> G2 0.80 -> G3 1.00; diagnosis alone negative; unseen-constructor transfer null at G2 and repaired by a one-bit meta-rule at G3; compounding bounded.",
+  "limitations": [
+   "Constructed Z/257 microcosm.",
+   "Human-supplied constructor grammar.",
+   "No independent review and no independent reproduction.",
+   "No OMEGA seal."
+  ],
+  "github_repository": "https://github.com/cainstudio/cain42-ksr96",
+  "github_discussion": "https://github.com/cainstudio/cain42-ksr96/discussions/1",
+  "hf_dataset": "https://huggingface.co/datasets/vicentenoriega/cain43-ksr96",
+  "hf_space_mirror": "https://huggingface.co/spaces/vicentenoriega/CAIN-42",
+  "published_at": "2026-12-07T23:36:36Z"
+ },
+ "latest_sealed_experiment_note": "KSR-107 is unsealed and does not displace the latest sealed experiment (KSR-92, OMEGA-000002065).",
+ "external_review_attestation": {
+  "schema": "cain42.external-review.v1",
+  "reviewer": "Amanda",
+  "affiliation": "Independent Reviewer (1amanda-ctrl)",
+  "public_key_ed25519": "yzmWfO1apIrOSmr3wGD/Xr7OGYw/6TtCX0ysUmUu3lQ=",
+  "signature": "NJJQMJ/LwIN+Tq42PaN+lhjuUqFvNArlJtHwiLfYnfb7ozVq+4I9Js7xI3LSn1+dIfTaE6kj2ndUNqvpbxGYAA==",
+  "reviewed_at": "2026-12-08T03:31:00Z",
+  "result": "PASS",
+  "scope": [
+   "cainstudio/cain-42-algorithmic-rsi-evidence (3/3 packaging tests, 34/34 standalone offline bundle verifiers, negative tamper rejection)",
+   "cainstudio/cain42-ksr81r-engine-replay (10/10 offline seal & statistical checks across seeds 1000-1007)"
+  ],
+  "ledger": "https://github.com/cainstudio/cain-42-external-review-ledger",
+  "attestation_file": "https://github.com/cainstudio/cain-42-external-review-ledger/blob/main/ATTESTATION_1AMANDA_2026-12-07.json",
+  "scope_note": "Signed scope: 100 public cainstudio repositories and 165 standalone offline verifiers PASSED; 3 private-source/monorepo scripts gated. Independence NOT ESTABLISHED; verified independent replications 0. Not a live engine re-execution.",
+  "verified_checks": {
+   "deterministic_verification_and_statistical_recomputation_checks": 47,
+   "packaging_unit_tests": "3/3",
+   "standalone_offline_bundle_verifiers": "34/34",
+   "active_1_byte_tamper_rejection": "10/12",
+   "ksr84r_offline_seal_and_statistical_checks": "10/10",
+   "ksr84r_seeds": "1000-1007",
+   "ksr84r_deterministic_arms_bit_identical": "15/16",
+   "environment": "Termux aarch64, Python 3.14, cryptography 51.0.0, NumPy 2.5.5"
+  },
+  "tier_note": "1 external attestation verified; 1 independent offline artifact/statistical replication (47 deterministic checks across two offline repositories); 0 withheld-source live engine re-executions.",
+  "reviewer_repository": "https://github.com/1amanda-ctrl/cain-42-3rd-party-independent-auditor-reviewer-assessment-analysis-",
+  "signed_document": "https://github.com/cainstudio/cain-42-external-review-ledger/blob/main/ATTESTATION_1AMANDA_2026-12-07.json",
+  "verified_pass_counts": {
+   "packaging": "3/3",
+   "offline_bundle_verifiers": "34/34",
+   "tamper_rejection": "10/12",
+   "ksr84r_seal_statistical": "10/10",
+   "ksr84r_seeds": "1000-1007",
+   "deterministic_arms_bit_identical": "15/16"
+  },
+  "signed_scope_repositories": 100,
+  "standalone_offline_verifiers_passed": 165,
+  "private_scripts_gated": 3,
+  "reviewer_independence_verified": false,
+  "verified_independent_offline_replications": 0,
+  "signed_offline_artifact_statistical_replications": 1,
+  "independent_offline_artifact_statistical_replications": 0,
+  "withheld_source_live_engine_reexecutions": 0
+ },
+ "external_review_scope_note": "Signed scope: 100 public cainstudio repositories and 165 standalone offline verifiers PASSED; 3 private-source/monorepo scripts gated. Independence NOT ESTABLISHED; verified independent replications 0. Not a live engine re-execution.",
+ "external_replications_note": "Counts full experiment re-runs / live engine re-executions. The scoped offline artifact and statistical work is signer-reported and its independence is unverified; verified independent counts are 0.",
+ "external_reviewer_attestations_verified": 1,
+ "independent_offline_artifact_statistical_replications": 0,
+ "withheld_source_live_engine_reexecutions": 0,
+ "standing_scientific_status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "external_review_status_endpoint": "/external-review-status.json",
+ "ksr107": {
+  "id": "KSR-107",
+  "title": "PROBE-SELECT: one labeled probe for second-order partition selection",
+  "class": "unsealed confirmatory campaign",
+  "status": "PARTIALLY_SUPPORTED",
+  "sealed": false,
+  "seal": null,
+  "seal_note": "No OMEGA seal claimed; local manifest/Merkle only.",
+  "merkle_root": "05d08250490acfe19601f863c5fe119bf796d2d3c5b66c5737513c72e8488b80",
+  "bundle": "https://clawx.click/evidence/ksr107-probe-select-2026-12-08/",
+  "verifier": "clawx-site/evidence/ksr107-probe-select-2026-12-08/verify_ksr107_offline.py",
+  "verification": "166/166 checks, 0 failures",
+  "external_review": "NOT_OBTAINED_FOR_THIS_CAMPAIGN",
+  "external_replications": 0,
+  "headline": "PROBE_SELECT 0.7036 vs FIXED 0.2614 (+0.4422) and DEV_SELECT 0.2727 (+0.4309); ORACLE 0.9858; one probe not sufficient for oracle.",
+  "limitations": [
+   "constructed Z/251 microcosm",
+   "one labeled probe",
+   "no external live engine reproduction",
+   "no OMEGA seal"
+  ]
+ },
+ "ksr109": {
+  "id": "KSR-109",
+  "title": "ACTIVE-PROBE: query-by-committee probe design for partition identification",
+  "class": "unsealed confirmatory campaign",
+  "status": "PARTIALLY_SUPPORTED",
+  "sealed": false,
+  "seal": null,
+  "merkle_root": "12774202ae72898d602d82e2dbf6d93f7699b8b55bdf5d132ffa0c525ab7ead0",
+  "bundle": "https://clawx.click/evidence/ksr109-active-probe-2026-12-08/",
+  "verifier": "clawx-site/evidence/ksr109-active-probe-2026-12-08/verify_ksr109_offline.py",
+  "verification": "53/53 checks, 0 failures",
+  "external_review": "NOT_OBTAINED_FOR_THIS_CAMPAIGN",
+  "external_replications": 0,
+  "headline": "TWO_ACTIVE 0.9232 vs ONE 0.7057 vs FIXED 0.2435; active one-probe not better than random; -0.0612 vs oracle."
+ },
+ "signer_reported_offline_artifact_statistical_replications_scoped": 1,
+ "verified_independent_statistical_reanalyses": 0,
+ "independent_live_engine_reproductions": 0,
+ "independent_scientific_replications": 0,
+ "reproduction_package_ksr81r": {
+  "repository": "https://github.com/cainstudio/cain-43-independent-reproduction",
+  "invitation": "https://github.com/cainstudio/cain-43-independent-reproduction/issues/1",
+  "experiment_id": "KSR-81R",
+  "published_utc": "2026-12-08",
+  "status": "published; invitation open; no external result",
+  "frozen_engine_published": true,
+  "counted_as_independent": false,
+  "internal_packaging_test": {
+   "verdict": "REPRODUCED",
+   "primary_claims": "14/14",
+   "structural_claims": "2/2",
+   "deterministic_arm_mismatches": 0,
+   "not_independent": true
+  },
+  "independent_live_engine_reproductions": 0,
+  "independent_scientific_replications": 0
+ },
+ "signed_offline_artifact_statistical_replications": 1,
+ "corrections_2026_12_11": {
+  "why": "Public disclosure audit found that earlier public-state fields overstated independence.",
+  "previous_values": {
+   "review_milestones.independently_reviewed": true,
+   "review_milestones.independently_replicated_offline_artifact_statistical": true
+  },
+  "current_values": {
+   "review_milestones.independently_reviewed": false,
+   "review_milestones.independently_replicated_offline_artifact_statistical": false
+  },
+  "preserved": "No historical experiment record or seal was modified. Only the public status interpretation was corrected."
+ },
+ "public_disclosure_2026_12_11": {
+  "date": "2026-12-11",
+  "url": "https://github.com/cainstudio/cain42-public-disclosure",
+  "local": "CAIN42_PUBLIC_DISCLOSURE_2026-12-11/PUBLIC_SCIENTIFIC_DISCLOSURE.md",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "independent_offline_reanalysis": 0,
+  "independent_live_engine_reproductions": 0,
+  "independent_scientific_replications": 0,
+  "signed_external_attestations": 1,
+  "reviewer_independence_verified": false,
+  "note": "This disclosure supersedes any prior public implication that CAIN-42 is independently reviewed or independently replicated. It is not."
+ },
+ "latest_cain42_rsi_mission": {
+  "id": "CAIN-42-RSI-2026-12-12",
+  "generated_at": "2026-12-11T23:09:40Z",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "record": "CAIN42_RSI_2026-12-12",
+  "public_disclosure": "CAIN42_PUBLIC_DISCLOSURE_2026-12-12",
+  "verdicts": {
+   "V2": "V2_BEATS_AI_SG_AND_HUMAN_DESIGN",
+   "RSI": "SECOND_ORDER_RSI_NOT_SUPPORTED"
+  },
+  "hda1": {
+   "A": "+0.0756",
+   "B": "+0.0589",
+   "sesoi": 0.05,
+   "false_positives": 0
+  },
+  "compute_matched": {
+   "V2_vs_AI_SG": {
+    "n": 30,
+    "mean": 0.073333,
+    "sd": 0.025371,
+    "ci95": [
+     0.063861,
+     0.082806
+    ],
+    "t": 15.832
+   }
+  },
+  "preregistration_sha256": "5285b9584b66a5e1f4642d4a84527835c25c973fdf4b565fafc24581e42410fb",
+  "evidence_sha256": "b8942718ed9c53c1de01d7e2436ba906a90b8678fbf1ee46e32a396753227c28",
+  "external_replication": "NONE",
+  "publication_scope": "external: GitHub public evidence repository + release + profile README; Hugging Face dataset + Space + two existing CAIN-42 Spaces; cainstudio.online, mcpgate.online, clawx.click top pinned strips and dedicated disclosure pages.",
+  "external_surfaces": [
+   "https://github.com/cainstudio/cain-42-rsi-mission-2026-12-12",
+   "https://github.com/cainstudio/cain-42-rsi-mission-2026-12-12/releases/tag/cain42-rsi-2026-12-12",
+   "https://github.com/cainstudio/cainstudio",
+   "https://huggingface.co/datasets/vicentenoriega/cain42-rsi-2026-12-12",
+   "https://huggingface.co/spaces/vicentenoriega/cain42-rsi",
+   "https://huggingface.co/spaces/vicentenoriega/CAIN-42",
+   "https://huggingface.co/spaces/vicentenoriega/cain42-rsi-papers",
+   "https://cainstudio.online/public-disclosure-2026-12-12.html",
+   "https://mcpgate.online/public-disclosure-2026-12-12.html",
+   "https://clawx.click/public-disclosure-2026-12-12.html"
+  ],
+  "published_at": "2026-12-11T23:36:26Z"
+ }
+}
