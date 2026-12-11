@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAIN-42 RSI Mission — V2 beats the human design (2026-12-12)</title>
+<meta name="description" content="Pinned CAIN-42 RSI evidence: V2 beats the human-designed mechanism by +0.1389/+0.1478 at 0.70x operations, zero false positives. Second-order RSI not supported.">
+<link rel="canonical" href="https://cainstudio.online/public-disclosure-2026-12-12.html">
+<style>
+:root{--bg:#07080a;--panel:#0e1116;--line:#20262f;--ink:#e8edf4;--muted:#9aa7b8;--green:#39ff14;--amber:#ffc857;--red:#ff5d5d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1100px 560px at 50% -10%,#101a12 0%,var(--bg) 55%);color:var(--ink);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 20px 80px}.status{display:inline-block;font:800 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;color:#0a0a0a;background:var(--amber);padding:8px 10px;border-radius:6px}
+h1{font-size:clamp(28px,4.4vw,50px);line-height:1.07;margin:18px 0 10px;letter-spacing:-.02em}h1 .g{color:var(--green)}
+.sub{color:var(--muted);font-size:clamp(15px,2vw,19px);max-width:850px}
+table{width:100%;border-collapse:collapse;margin:22px 0 8px;font-size:15px}th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.08em}td.n{text-align:right;font-variant-numeric:tabular-nums;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.big{color:var(--green);font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:24px 0}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}.card h3{margin:0 0 6px;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}.card .v{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}.card .v.green{color:var(--green)}.card .v.amber{color:var(--amber)}.note{color:var(--muted);font-size:14px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}a.btn{display:inline-block;text-decoration:none;color:#07110a;background:var(--green);font-weight:800;padding:11px 15px;border-radius:9px}a.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}pre{background:#0a0d12;border:1px solid var(--line);border-radius:10px;padding:14px;overflow:auto;font-size:13px}
+.foot{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.red{color:var(--red)}.amber{color:var(--amber)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<span class="status">AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED</span>
+<h1>CAIN-42 <span class="g">beats the human-designed mechanism</span> at equal nominal budget.</h1>
+<p class="sub">Pinned result of the CAIN-42 RSI mission, 2026-12-12. Two independent fresh drand seed sets. Full-ledger compute accounting. Zero false positives. The V2 stream solves <strong>+0.1389 / +0.1478</strong> more than the human design and <strong>+0.0733 / +0.0733</strong> more than the previous AI stream while using <strong>0.70×</strong> the operations.</p>
+
+<div class="grid">
+<div class="card"><h3>V2 − Human · Set A</h3><div class="v green">+0.1389</div><div class="note">0.9644 vs 0.8256</div></div>
+<div class="card"><h3>V2 − Human · Set B</h3><div class="v green">+0.1478</div><div class="note">0.9633 vs 0.8156</div></div>
+<div class="card"><h3>V2 − prior AI stream</h3><div class="v green">+0.0733</div><div class="note">both salts · 0.70× full ops</div></div>
+<div class="card"><h3>False positives</h3><div class="v">0</div><div class="note">strict test-gated admission</div></div>
+</div>
+
+<table>
+<tr><th>Arm</th><th class="n">Set A</th><th class="n">Set B</th><th class="n">Full ops A</th><th class="n">Capability / 1k ops</th></tr>
+<tr><td>Human-designed</td><td class="n">0.8256</td><td class="n">0.8156</td><td class="n">22,508</td><td class="n">0.0367</td></tr>
+<tr><td>HDA-1 AI stream</td><td class="n">0.8911</td><td class="n">0.8900</td><td class="n">42,977</td><td class="n">0.0207</td></tr>
+<tr><td><strong>V2 (CAIN-42)</strong></td><td class="n big">0.9644</td><td class="n big">0.9633</td><td class="n">29,904</td><td class="n">0.0323</td></tr>
+</table>
+<p class="note">30 fresh drand seeds per salt. Equal nominal budget. Every evaluation charged, including fresh-task, final-evaluation and transfer search.</p>
+
+<div class="card" style="margin-top:18px">
+<h3 style="margin-top:0">Second-order RSI — the honest negative</h3>
+<p class="note" style="font-size:15px;margin:0">Preregistered SESOI was +0.05. Recursive meta-improvement gained only <strong class="amber">+0.0175</strong> (A) and <strong class="amber">+0.0200</strong> (B) over frozen, with confidence intervals crossing zero. The meta-search made 46/120 adoptions, often on a one-task difference in a 6-task probe, and <strong class="red">never rediscovered the AI's own invention mechanism</strong>. Verdict: <strong class="red">SECOND_ORDER_RSI_NOT_SUPPORTED</strong>. The failure is preserved, not hidden.</p>
+</div>
+
+<div class="grid">
+<div class="card"><h3>HDA-1 frozen confirmation</h3><div class="v green">+0.0756 / +0.0589</div><div class="note">AI vs human; SESOI +0.05; 38/38 verifier checks</div></div>
+<div class="card"><h3>New verified primitives</h3><div class="v">3</div><div class="note">DUAL_SCAN, GENERIC_PIPE; FIXPOINT_DIST rejected as redundant</div></div>
+<div class="card"><h3>Capability frontier</h3><div class="v">39/40</div><div class="note">grammar-relative; only alg_poly_drawdown needs depth 3</div></div>
+<div class="card"><h3>Independent replication</h3><div class="v red">NONE</div><div class="note">internal, reproducible evidence only</div></div>
+</div>
+
+<div class="links">
+<a class="btn" href="https://github.com/cainstudio/cain-42-rsi-mission-2026-12-12">GitHub evidence repository</a>
+<a class="btn alt" href="https://huggingface.co/datasets/vicentenoriega/cain42-rsi-2026-12-12">Hugging Face dataset</a>
+<a class="btn alt" href="https://huggingface.co/spaces/vicentenoriega/cain42-rsi">Hugging Face Space</a>
+<a class="btn alt" href="https://github.com/cainstudio/Cain-42">Main CAIN-42 repository</a>
+</div>
+
+<div class="foot">
+<p><strong>Reproduce:</strong></p>
+<pre>python3 -I cain/hda/verify_hda1_offline.py artifacts/hda
+python3 -m cain.rsi42.verify_prereg
+python3 CAIN42_RSI_2026-12-12/CAIN_REPRODUCTION_PACKAGE/verify_all.py</pre>
+<p>Preregistration SHA-256: <code>5285b9584b66a5e1f4642d4a84527835c25c973fdf4b565fafc24581e42410fb</code></p>
+<p>Evidence commit: <code>301185a174e3448a8663941c0943701a367917c8</code> · Controls commit: <code>2ec3a4371fdd477ed251f5299d0fdb3aa5617ddd</code></p>
+<p>Constructed micro-IR benchmark; same team authored engine, tasks and analysis. No external replication. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. LEVEL E: NOT ESTABLISHED.</p>
+</div>
+</div>
+</body>
+</html>
