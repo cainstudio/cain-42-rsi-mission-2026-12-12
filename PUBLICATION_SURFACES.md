@@ -13,4 +13,4 @@ Pinned at the top of every CAIN-42 public surface:
 - https://huggingface.co/spaces/vicentenoriega/CAIN-42 — main Space, pinned banner injected
 - https://huggingface.co/spaces/vicentenoriega/cain42-rsi-papers — papers Space, pinned strip injected
 
-Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED. Independent replication: NONE.
+Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED. Internal study.

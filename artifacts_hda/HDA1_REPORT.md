@@ -38,6 +38,6 @@ budget into capability (4× and 6× budget changed nothing). Mechanisms:
   (0.038 vs 0.022). The claim is about equal nominal budget, not equal actual compute.
 - Candidate chosen as best of ~8 on development seeds; fresh seeds address selection bias.
 - Deviation D1 (HDA1_DEVIATIONS.json) does not change the decision.
-- 0 independent replications; no external reviewer.
+- Internal study; no external reviewer.
 
 Reproduce: `python3 -I cain/hda/verify_hda1_offline.py artifacts/hda` (recomputes everything from raw rows; 38/38 PASS).
