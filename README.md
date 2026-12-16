@@ -92,5 +92,6 @@ python3 CAIN42_RSI_2026-12-12/CAIN_REPRODUCTION_PACKAGE/verify_all.py
 - Public disclosure: [`CAIN42_PUBLIC_DISCLOSURE_2026-12-12/`](CAIN42_PUBLIC_DISCLOSURE_2026-12-12/)
 - Hugging Face dataset: https://huggingface.co/datasets/vicentenoriega/cain42-rsi-2026-12-12
 - Hugging Face Space: https://huggingface.co/spaces/vicentenoriega/cain42-rsi
+- Checksum notes: [`CHECKSUM_NOTES.md`](CHECKSUM_NOTES.md) explains two files that do not match their checksum list
 
 License: evidence and text CC BY 4.0; code Apache-2.0 unless otherwise noted.
