@@ -73,11 +73,24 @@ hidden.
 
 ## Reproduction
 
+**Verify offline (added 18 Dec 2026):**
+
 ```bash
-python3 -I code/hda/verify_hda1_offline.py artifacts_hda
-python3 -m cain.rsi42.verify_prereg        # from the main repository root
-python3 CAIN42_RSI_2026-12-12/CAIN_REPRODUCTION_PACKAGE/verify_all.py
+git clone https://github.com/cainstudio/cain-42-rsi-mission-2026-12-12 && cd cain-42-rsi-mission-2026-12-12
+python3 -I VERIFY.py        # Python 3.10+, openssl; no network; last line: OVERALL: PASS (7/7)
 ```
+
+It checks the 17 frozen file hashes, the RFC-3161 timestamp, the re-derived drand seeds, the HDA-1 frozen record, and both `SHA256SUMS.txt` lists. Two metadata files differ from their list for recorded reasons (`PUBLICATION_MANIFEST.json`, edited in `a923b9a`; `EVIDENCE_COMMIT.json`, a post-commit addendum); the verifier pins their exact current content and says so. This checks integrity and the recorded statistics; it does not re-run the experiment. `artifacts_hda/` had no hash list; the one inside `VERIFY.py` was made on 18 Dec 2026 and only detects later changes.
+
+The commands below are the original ones. They are kept unchanged, but the last two only work on CAIN's own server: they hard-code `/root/cain-studio-platform` and expect the engine under `cain/` (here it is `code/`). `VERIFY.py` runs their unchanged logic against this repository instead.
+
+```bash
+python3 -I code/hda/verify_hda1_offline.py artifacts_hda      # works here
+python3 -m cain.rsi42.verify_prereg        # CAIN server only
+python3 CAIN42_RSI_2026-12-12/CAIN_REPRODUCTION_PACKAGE/verify_all.py   # CAIN server only
+```
+
+`code/ksr81r/verify_ksr81r_offline.py` checks the KSR-81R bundle, which is not in this repository; use [cain-43-independent-reproduction](https://github.com/cainstudio/cain-43-independent-reproduction) (`./VERIFY_QUICK.sh`).
 
 ## Scope and limits
 
